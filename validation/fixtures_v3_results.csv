@@ -1,0 +1,23 @@
+Case,Fixture or change,Expected,Observed,Result nodes,Check
+P01,"Verified name form, supported",Yes,Yes,0,PASS
+P02,"Identity left unresolved, disputed with an uncertain current review",Yes,Yes,0,PASS
+P03,Model proposal with its extraction run and snapshot,Yes,Yes,0,PASS
+N01,Subject replaced with a literal,No,No,1,PASS
+N02,Predicate replaced with a literal,No,No,1,PASS
+N03,Evidence link removed,No,No,1,PASS
+N04,Current-review link removed from a supported assertion,No,No,1,PASS
+N05,Reviewer association removed,No,No,1,PASS
+N06,Review time replaced with an untyped literal,No,No,1,PASS
+N07,Current review taken from another assertion's history,No,No,1,PASS
+N08,Reject outcome on the current review of a supported assertion,No,No,1,PASS
+N09,Evidence source replaced with a literal,No,No,1,PASS
+N10,Whole-resource flag added alongside a selector,No,No,1,PASS
+N11,Second object added to an assertion,No,No,1,PASS
+N12,Review-history link removed,No,No,1,PASS
+N13,Second status added,No,No,1,PASS
+N14,Status outside the vocabulary (inconclusive),No,No,1,PASS
+N15,Origin outside the vocabulary,No,No,1,PASS
+N16,Model proposal without its extraction run,No,No,1,PASS
+N17,Model proposal without a quotation check,No,No,1,PASS
+N18,Extraction run without a model identifier,No,No,1,PASS
+N19,Snapshot digest that is not a SHA-256 value,No,No,1,PASS

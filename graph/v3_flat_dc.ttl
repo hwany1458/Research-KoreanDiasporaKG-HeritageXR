@@ -1,0 +1,997 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix ns1: <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatprop/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A01> dc:creator "Daniels, Paula" ;
+    dc:publisher "Visual Communications (via Calisphere)" ;
+    dc:rights "Copyrighted. Rights are owned by Visual Communications. Transmission or reproduction of materials protected by copyright beyond that allowed by fair use requires the written permission of the copyright owner." ;
+    dc:subject "An, Ch'ang-ho, 1878-1938",
+        "Cuddy",
+        "Cuddy, Susan Ahn, 1915-2015",
+        "Dosan Chang Ho Ahn",
+        "Helen Ahn",
+        "Susan Ahn Cuddy" ;
+    dc:title "Susan Ahn Cuddy Oral Histories" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A02> dc:creator "Daniels, Paula" ;
+    dc:publisher "Internet Archive / California Revealed" ;
+    dc:rights "Copyrighted. Rights are owned by Visual Communications. … (A01보다 4문장 더 김)" ;
+    dc:subject "An, Chang-ho, 1878-1938",
+        "Cuddy",
+        "Cuddy, Susan Ahn, 1915-",
+        "Dosan Chang Ho Ahn",
+        "Helen Ahn",
+        "Susan Ahn Cuddy" ;
+    dc:title "Susan Ahn Cuddy Oral Histories" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A03> dc:publisher "USC Korean Studies Institute" ;
+    dc:rights "Copyright © 2026 University of Southern California" ;
+    dc:subject "Ahn",
+        "Ahn Chang Ho",
+        "Gloria Koo",
+        "Helen",
+        "Horace Grant Underwood",
+        "Mrs. Ahn",
+        "Philip",
+        "Philson",
+        "Ralph",
+        "Rhiannon Montelius",
+        "Soorah",
+        "Susan" ;
+    dc:title "Ahn Family House - Korean Studies Institute" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A04> dc:creator "Sky You" ;
+    dc:publisher "Los Angeles Public Library" ;
+    dc:rights "표시 없음" ;
+    dc:subject "Ahn Chang Ho",
+        "Dosan Ahn Chang Ho",
+        "Dosan Chang Ho Ahn",
+        "Lee Hye-Ryeon" ;
+    dc:title "Spotlight On Activist Dosan Ahn Chang Ho" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A05> dc:creator "Sung Kim" ;
+    dc:publisher "Los Angeles Public Library" ;
+    dc:rights "미수집 (캡션: Photo provided courtesy of Philip Cuddy)" ;
+    dc:subject "Bing Crosby",
+        "Dosan Ahn Chang Ho",
+        "Dr. Leslie Moe Kaiser",
+        "Emma Lee",
+        "Frank Cuddy",
+        "Helen Ahn",
+        "Philip Cuddy",
+        "Phillip Ahn",
+        "Susan",
+        "Susan Ahn Cuddy" ;
+    dc:title "Susan Ahn Cuddy: Asian American Trailblazer" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A06> dc:publisher "USC East Asian Library (OAC)" ;
+    dc:rights "All requests for permission to publish or quote from manuscripts must be submitted in writing to the Curator of the Korean Heritage Library." ;
+    dc:subject "Ahn, Philip, 1905-1978",
+        "Anna May Wong",
+        "Bing Crosby",
+        "Dosan Ahn Chang-ho",
+        "Helen Lee Ahn",
+        "Philip Ahn",
+        "Shirley Temple",
+        "Susan Ahn Cuddy" ;
+    dc:title "Philip Ahn papers, 1935-2001" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A07> dc:publisher "USC Cinematic Arts Library (OAC)" ;
+    dc:rights "All requests for permission to publish or quote from manuscripts must be submitted in writing to the Cinematic Arts Library at cin@usc.edu." ;
+    dc:subject "Ahn, Philip, 1905-1978",
+        "Philip Ahn",
+        "Ralph Ahn" ;
+    dc:title "Philip Ahn scripts" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A08> dc:publisher "Los Angeles Public Library (via Calisphere)" ;
+    dc:rights "Images available for reproduction and use. Please see the Ordering & Use page …" ;
+    dc:subject "Ahn, Philip,--1905-1978",
+        "Philip Ahn",
+        "Soo Wong",
+        "Wong, Soo" ;
+    dc:title "Philip Ahn with Soo Wong" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A09> dc:publisher "LAPL Shades of L.A. (via Calisphere)" ;
+    dc:rights "불확실 (두 번 조회 결과 상이)" ;
+    dc:subject "Ahn Changho",
+        "An, Ch'ang-ho,--1878-1938",
+        "Dosan Ahn Chang Ho",
+        "Dosan Chang Ho Ahn",
+        "Susan",
+        "Susan Ahn Cuddy" ;
+    dc:title "Dosan Ahn Chang Ho (검색 제목; 페이지 H1 미확정)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A10> dc:publisher "LAPL Shades of L.A. exhibit" ;
+    dc:rights "미수집" ;
+    dc:subject "Ahn Changho",
+        "Frank Cuddy",
+        "Philip Ahn",
+        "Soorah Ahn Buffum",
+        "Susan Ahn Cuddy" ;
+    dc:title "Susan Ahn Cuddy – Shades of L.A." .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A11> dc:publisher "HMDB (USC 설치 표지석)" ;
+    dc:rights "미수집" ;
+    dc:title "The Ahn Family Residence" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A12> dc:publisher "한인역사박물관 (kahistorymuseum.org)" ;
+    dc:rights "Copyright (C) KahistoryMuseum.org All rights reserved." ;
+    dc:subject "Hea Ryun Lee",
+        "李惠鍊",
+        "도산 안창회",
+        "이갑",
+        "이혜련" ;
+    dc:title "이혜련 Hea Ryun Lee 李惠鍊" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A13> dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "공공누리" ;
+    dc:subject "安昌鎬",
+        "島山",
+        "李惠鍊",
+        "도산 안창호",
+        "안창호",
+        "안필영",
+        "안혜련",
+        "이석관(李錫觀)",
+        "이헬렌",
+        "이혜련",
+        "필립",
+        "헬렌 안" ;
+    dc:title "이혜련(李惠鍊)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A14> dc:creator "손인수" ;
+    dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "미수집 (동일 사이트 공공누리)" ;
+    dc:subject "安昌浩",
+        "도산(島山)",
+        "안수라",
+        "안수산",
+        "안창호",
+        "안필립",
+        "안필선",
+        "안필영",
+        "안흥국(安興國)",
+        "이혜련" ;
+    dc:title "안창호 / 安昌浩" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A15> dc:creator "김형목" ;
+    dc:publisher "독립기념관 (월간 독립기념관)" ;
+    dc:rights "표시 없음" ;
+    dc:subject "安昌鎬",
+        "도산",
+        "도산(島山)",
+        "밀러(F.S. Miller)",
+        "안창호",
+        "안필립",
+        "안혜련",
+        "안흥국(安興國)",
+        "이헬렌",
+        "이혜련",
+        "헬렌 안(Helen Ahn)",
+        "혜련",
+        "황씨" ;
+    dc:title "아름다운 인연" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A16> dc:creator "이윤옥" ;
+    dc:publisher "대한인국민회 기념재단 (knamf.org)" ;
+    dc:rights "미수집" ;
+    dc:subject "Philip Ahn",
+        "Philson Ahn",
+        "Ralph Ahn",
+        "도산 안창호",
+        "랄프 안",
+        "안필영",
+        "오광선",
+        "이혜련",
+        "정정화",
+        "정현숙",
+        "필립",
+        "혜련" ;
+    dc:title "이혜련 여사의 발자취를 찾아서" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A17> dc:creator "Joann Im" ;
+    dc:publisher "Los Angeles Public Library" ;
+    dc:rights "미수집" ;
+    dc:subject "Ahn Chang Ho",
+        "Dosan Chang Ho Ahn",
+        "Helen Ahn",
+        "Hye Ryeon Lee" ;
+    dc:title "The History of Koreatown: A Heartbeat of Los Angeles" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A18> dc:publisher "UC Riverside (UCR News)" ;
+    dc:rights "캡션: Photo courtesy of the Korean American digital archive at USC." ;
+    dc:title "'Uncovering the buried past of early Korean American history' in Riverside" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/A19> dc:publisher "UC Riverside (UCR Magazine)" ;
+    dc:rights "캡션: (UCR/Stan Lim)" ;
+    dc:title "The Sweet Taste of Freedom" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B01> dc:publisher "USC Digital Library (via Calisphere)" ;
+    dc:rights "미수집" ;
+    dc:subject "Van Bernard" ;
+    dc:title "Korean pilot school. Willows Daily Journal. Articles" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B02> dc:publisher "USC Digital Library (via Calisphere), KADA" ;
+    dc:rights "East Asian Library, USC … May not be copied without permission of the Korean Heritage Library, USC." ;
+    dc:title "Redwood City Aviation School. Redwood City Tribune. Articles" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B03> dc:creator "윤선자",
+        "홍선표",
+        "홍윤정" ;
+    dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "공공누리" ;
+    dc:subject "Frank K. Bryant",
+        "Van Bernard",
+        "吳臨夏",
+        "吳臨河",
+        "禹炳玉",
+        "金種林",
+        "김전",
+        "김종림",
+        "김태선",
+        "노백린",
+        "박대일",
+        "박유대",
+        "박희성",
+        "브라이언트",
+        "손리도",
+        "신영철",
+        "신형곤",
+        "오림하",
+        "우병옥",
+        "이도선",
+        "이영기",
+        "이용선",
+        "이초",
+        "임상희",
+        "정리용",
+        "정몽룡",
+        "정흥성",
+        "조기초",
+        "조종익",
+        "조진환",
+        "최능익",
+        "최명길",
+        "홍종만",
+        "盧伯麟",
+        "李用善",
+        "李超" ;
+    dc:title "대한인비행가양성소 (大韓人飛行家養成所)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B04> dc:creator "곽림대",
+        "이명화" ;
+    dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "공공누리" ;
+    dc:subject "Frank K. Bryant",
+        "雩南李承晩",
+        "김종림",
+        "노백린",
+        "도산안창호",
+        "브라이언트",
+        "쌀의 대왕",
+        "오림하",
+        "우병옥",
+        "윤병구",
+        "이용근",
+        "이용선",
+        "이용식",
+        "이초",
+        "장병훈",
+        "한장호" ;
+    dc:title "비행사양성소(윌로우쓰) / 飛行士養成所(Willows)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B05> dc:creator "이명화" ;
+    dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "공공누리" ;
+    dc:subject "김종림",
+        "노백린",
+        "쌀의 대왕",
+        "金鐘林" ;
+    dc:title "김종림(金鐘林)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B06> dc:creator "김정인" ;
+    dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "공공누리" ;
+    dc:subject "景輔",
+        "桂園",
+        "盧伯麟",
+        "盧鎭邦",
+        "경보",
+        "계원",
+        "김규식",
+        "노백린",
+        "노진방",
+        "박용만",
+        "이승만" ;
+    dc:title "노백린(盧伯麟)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B07> dc:creator "신일철" ;
+    dc:publisher "한국학중앙연구원 한국민족문화대백과사전" ;
+    dc:rights "공공누리" ;
+    dc:subject "朴希聖",
+        "格巖",
+        "격암",
+        "박희성" ;
+    dc:title "박희성(朴希聖)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B08> dc:creator "임종현" ;
+    dc:publisher "독립기념관 (월간 독립기념관)" ;
+    dc:rights "미수집" ;
+    dc:subject "Alice Paik",
+        "Chong-lim kim",
+        "Foster M. Porter",
+        "Philip B. Cross",
+        "김종림",
+        "노백린",
+        "박희성",
+        "신광희",
+        "안창호",
+        "앨리스 백",
+        "오림하",
+        "우병옥",
+        "이용근",
+        "이용선",
+        "이용식",
+        "이재수",
+        "이초",
+        "장병훈",
+        "코리아",
+        "포스터 포터",
+        "필립 크로스",
+        "한장호" ;
+    dc:title "한국 최초의 비행학교, 윌로우스 한인비행사양성소" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B09> dc:publisher "대한인국민회 기념재단 (KNAMF)" ;
+    dc:rights "© 대한인국민회 기념재단. KNAMF BLOG" ;
+    dc:subject "김 립",
+        "김 훈",
+        "김구",
+        "김덕진",
+        "김성옥",
+        "김종림",
+        "김홍량",
+        "노백린",
+        "노태연",
+        "도인권",
+        "박용만",
+        "박은식",
+        "백미대왕",
+        "손정도",
+        "신규식",
+        "안창호",
+        "유동열",
+        "윤치성",
+        "이갑",
+        "이동녕",
+        "이동휘",
+        "이승만",
+        "최명식",
+        "최일",
+        "최창식",
+        "한진교",
+        "허용" ;
+    dc:title "노백린 장군" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B10> dc:publisher "Korean Independence Legacy (비영리)" ;
+    dc:rights "표시 없음" ;
+    dc:title "Kim Chong Lim — Korean Independence Legacy" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B11> dc:publisher "APIAHiP (비영리)" ;
+    dc:rights "© 2026 (비영리)" ;
+    dc:title "Day 105: Willows Korean Aviation School, Glenn County, California" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B12> dc:publisher "Air Zoo Aerospace & Science Center" ;
+    dc:rights "미수집" ;
+    dc:title "Training Korean American Pilots in the 1920s: Willows Korean Aviation School" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B13> dc:publisher "미주중앙일보" ;
+    dc:rights "© Joongangilbo USA" ;
+    dc:title "[1920, 대한민국 하늘을 열다-38] 비행학교/비행대 창설 (11)미군 조종사 출신들도 속속 합류" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B14> dc:publisher "중부매일" ;
+    dc:rights "무단전재 및 재배포 금지" ;
+    dc:title "한국공군의 시초 윌로우스 비행학교 사진 최초 공개" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B15> dc:publisher "한국일보" ;
+    dc:rights "미수집" ;
+    dc:title "창공에 품은 조국 독립의 꿈, 대한민국 임시정부 비행학교" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B16> dc:publisher "노컷뉴스" ;
+    dc:rights "미수집" ;
+    dc:title "독립기념관, 한국공군의 뿌리 '윌로우스 비행학교' 사진 최초 공개" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B17> dc:publisher "sanfrancisco1920.com" ;
+    dc:rights "표시 없음" ;
+    dc:title "San Francisco 1920: The Willows Aviation Corps" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/B18> dc:publisher "The Korea Herald" ;
+    dc:rights "미수집" ;
+    dc:title "U.S. considering designating Korean-established pilot school site as historical asset" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C01> dc:publisher "UH Mānoa Library ScholarSpace (CKS)" ;
+    dc:rights "Attribution-NonCommercial-NoDerivs 3.0 United States" ;
+    dc:subject "?, Kyeng Chang",
+        "An, Ark Poong",
+        "An, Chai Chang",
+        "An, Chai Duk",
+        "An, Chai Sun",
+        "An, Chak Chi",
+        "An, Chan Oh",
+        "An, Chang Hoon",
+        "An, Chang Kwan",
+        "An, Chang Nok",
+        "An, Chang Soon",
+        "An, Che Ok",
+        "Choo, In Sang",
+        "Hong, Soon Ye",
+        "Yone Hee",
+        "Yun See" ;
+    dc:title "Korean Passengers Arriving at Honolulu, 1903-1905" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C02> dc:publisher "UH Mānoa Library ScholarSpace" ;
+    dc:rights "CC BY-NC-ND 3.0 US" ;
+    dc:subject "Frank Min",
+        "Kim You-sun",
+        "Min Ŭi-Kyŏng" ;
+    dc:title "Passports Issued to Koreans in Hawai'i, 1910 -1924" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C03> dc:creator "Murabayashi, Duk Hee Lee",
+        "Oh, Hyun-Jee",
+        "Sung, Vivian" ;
+    dc:publisher "UH Mānoa Library ScholarSpace" ;
+    dc:rights "CC BY-NC-ND 3.0 US" ;
+    dc:subject "An",
+        "An Chunggŭn",
+        "Itō",
+        "Itō Hirobumi" ;
+    dc:title "Hawai'i Contributors to the Defense of An Chunggŭn, 1909-1910" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C04> dc:publisher "UH Mānoa Library ScholarSpace" ;
+    dc:rights "CC BY-NC-ND 3.0 US" ;
+    dc:title "Early Membership of Korean Methodist Churches in Hawai'i" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C05> dc:creator "Brandon Palmer" ;
+    dc:publisher "UH Mānoa Library ScholarSpace" ;
+    dc:rights "CC BY-NC-ND 3.0 US" ;
+    dc:subject "Doctor Rhee",
+        "Dr. Rhee",
+        "Rhee",
+        "Rhee Syngman",
+        "Synghman [sic] Rhee",
+        "Syngman Rhee",
+        "Young M. Park" ;
+    dc:title "Koreans in Honolulu Newspapers, 1903-1945" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C06> dc:creator "Daisy Chun Rhodes",
+        "Rhodes, Daisy Chun" ;
+    dc:publisher "UH Mānoa Library eVols" ;
+    dc:rights "표시 없음" ;
+    dc:subject "Timothy Wee",
+        "Wee, Timothy" ;
+    dc:title "Interview with Timothy Wee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C07> dc:creator "Daisy Chun Rhodes",
+        "Rhodes, Daisy Chun" ;
+    dc:publisher "UH Mānoa Library eVols" ;
+    dc:rights "표시 없음" ;
+    dc:subject "Harry Yu",
+        "Yu, Harry" ;
+    dc:title "Interview with Harry Yu" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C08> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:title "038 Korean Picture Brides Interview Collection" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C09> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:subject "Mollie Hon Min" ;
+    dc:title "047 Chan Ho and Mollie Hong Min Collection" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C10> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:subject "Chun Young Taik",
+        "Chun Young-Taik" ;
+    dc:title "054 Chun Young Taik Family Collection" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C11> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:subject "Timothy I Wee",
+        "Timothy I. Wee" ;
+    dc:title "024 Timothy I Wee Collection" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C12> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:subject "Susan Chun Lee" ;
+    dc:title "014 Susan Chun Lee Family Collection" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C13> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "Copyright is retained by the author of items in this collection, her descendants, or the repository …" ;
+    dc:subject "Ahe",
+        "Betty Lou Kam",
+        "Betty Wo",
+        "Bonnie",
+        "Carolyn Luke",
+        "Charlie Aldinger",
+        "Chun Soo Sung",
+        "Colonel James Terry Craig",
+        "Dorothy",
+        "Dorothy A. Lee",
+        "Dorothy Aihe Lee",
+        "Edward Doo Chun Choy",
+        "Elena Chan",
+        "Ellen Lee",
+        "Ellen O.I. Craig Choy",
+        "Ellen O.I. Lee",
+        "Esther Park",
+        "General Walters",
+        "Harold Moorman",
+        "Helen Chambers",
+        "Henry",
+        "Henry D. Lee",
+        "Henry D.B. Lee",
+        "Henry Dongbin Lee",
+        "Henry Lee",
+        "Honim",
+        "Jae Ok Chun",
+        "James Terry Craig",
+        "Joseph",
+        "Joseph R. Farrington",
+        "Judy Dawson",
+        "K. M. Chun",
+        "K. S. Lyu",
+        "K.M. Chun",
+        "Kali Watson",
+        "Karen Armstrong",
+        "L.A. Hiles",
+        "Leila Diamond",
+        "Margaret S. Seay",
+        "Mary Park",
+        "MelvaMoline",
+        "Monkie",
+        "Mr. Henry D. Lee",
+        "Mrs. Henry D.B.Lee",
+        "Nami Takimasu",
+        "Nancy Ellis",
+        "Nancy Mathiasen",
+        "Ock In Ryu",
+        "Ok Hei Lyu",
+        "Peggy Eu",
+        "Rev. Sa Yong Whang",
+        "Robyn Buntin",
+        "Rose A. Lee",
+        "Rose Lee",
+        "Samuel",
+        "Samuel W.Y. Lee",
+        "Samuel Wha Young Lee",
+        "Sherman Hee",
+        "Soo Kyeung Chun",
+        "Soo Myeng Chun Park",
+        "Soon Hyun",
+        "Stella",
+        "Stella O.H. Lee",
+        "Susan",
+        "Susan Chun",
+        "Susan Lee",
+        "Syngman Rhee",
+        "Timothy Y.C. Choy",
+        "Timothy Young Chu Choy",
+        "Wook Tai Yi",
+        "You K. Sung",
+        "president Syngman Rhee",
+        "이승만" ;
+    dc:title "Susan Chun Lee Family Papers (AM.014)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C14> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:title "055 Kook Min Hur of Hawaii Records" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C15> dc:creator "Do Young Park" ;
+    dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "표시 없음" ;
+    dc:subject "김 마구럿",
+        "김홍주",
+        "류태연" ;
+    dc:title "Kook Min Hur (Korean National Association) Records, RG-20550" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C16> dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "없음" ;
+    dc:subject "Dorothy Bok Yuen Park-Kataoka" ;
+    dc:title "052 Dorothy Bok Yuen Park Kataoka Collection" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C17> dc:creator "Roberta W. S. Chang" ;
+    dc:publisher "UH Center for Korean Studies" ;
+    dc:rights "미수집" ;
+    dc:subject "Chang, Robert Won Bae",
+        "Chang, Rosie",
+        "Choi, Clarence",
+        "Choi, Emily Lee",
+        "Choy, Mary Whang",
+        "Chun, Agnes Rho",
+        "Chung, Charles",
+        "Chung, George M.Y.",
+        "Chung, Hazel Pahk",
+        "Chung, Julia Chang",
+        "Chung, Nam Young",
+        "Dunn, Minnie You",
+        "Dunn, Phyllis",
+        "Halm, Howard",
+        "Halm, Mary",
+        "Han, John",
+        "Han, Mary Moon",
+        "Hong, Patricia Kim",
+        "Hong, S. Y. Skip",
+        "Hong, Tai Sung",
+        "Jhung, Bryson",
+        "Kanada, Caroline Lee",
+        "Kang, Esther",
+        "Kang, Lucille Lee",
+        "Kang, Yong Ok",
+        "Kim, Edward",
+        "Kim, Jimmy",
+        "Kim, Margaret Yang",
+        "Kim, Marian Lyu",
+        "Kim, Walter Tae Bong",
+        "Kim, Yin",
+        "Ko, Bob",
+        "Kobayashi, Katherine Kwon",
+        "Kwon, Agnes Park",
+        "Lee, Angeline",
+        "Lee, Charles",
+        "Lee, Jonah",
+        "Mack, Ruth Lee",
+        "Min, Chan Ho",
+        "Min, Mollie" ;
+    dc:title "Roberta W. S. Chang Interview Collection on descendants of the first Korean immigrants in Hawai'i (AM.023.01)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C18> dc:creator "Duk Hee Lee Murabayashi" ;
+    dc:publisher "UH Center for Korean Studies (ckslib)" ;
+    dc:rights "표시 없음" ;
+    dc:subject "Donald C.W. Kim" ;
+    dc:title "50/70th Anniversary Celebration Collection (AM-018.1/018.2)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C19> dc:creator "Chang, Roberta" ;
+    dc:publisher "USC East Asian Library (OAC)" ;
+    dc:rights "All requests for permission to publish or quote from manuscripts must be submitted in writing to the Curator of the Korean Heritage Library." ;
+    dc:subject "Rhee, Syngman, 1875-1965",
+        "Syngman Rhee" ;
+    dc:title "Korean National Association in Hawaii and related lawsuits collection, 1915-1945 (Coll. 3004)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flat/C20> dc:publisher "UCLA Library Special Collections (OAC)" ;
+    dc:rights "Property rights to the physical objects belong to UCLA Library Special Collections. All other rights, including copyright, are retained by the creators and their heirs." ;
+    dc:subject "Ham",
+        "Ham, Ho Young, 1868-1954--Archives.",
+        "Hannah Chur Ham",
+        "Ho Young Ham",
+        "Syngman Rhee",
+        "Tai Young Hahm" ;
+    dc:title "Ho Young Ham papers, 1873-1984 (LSC.0697)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/org/willows> ns1:112873ec "77명" ;
+    ns1:20c816b0 "30 students" ;
+    ns1:4fd3b822 "24명" ;
+    ns1:60f69933 "오림하·우병옥·이용선·이초" ;
+    ns1:6e7cb7c1 "30명" ;
+    ns1:6eece837 "미국인 기술자 1인과 비행사 6명" ;
+    ns1:7828e882 "77 pilots until 1923" ;
+    ns1:ac32611a "28 students" ;
+    ns1:d0e354d7 "1921년 4월" ;
+    ns1:d9e5f60b "1920년 2월 20일" ;
+    ns1:e34e93f4 "six Korean pilots" ;
+    ns1:f31d8e19 "nine" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P001> dc:title "Ahn Chang-ho" ;
+    ns1:0f1d58e6 "late 1904 or early 1905" ;
+    ns1:398abaac "1905" ;
+    ns1:4c8183cd "1904" ;
+    ns1:67149db5 "1963 대한민국장" ;
+    ns1:6caad2e5 "late 1913" ;
+    ns1:7268d6e1 "1963" ;
+    ns1:98f7618d "1904-1907 and 1911-1913" ;
+    ns1:b4fd194d "1904" ;
+    ns1:d7ee0e12 "1914" ;
+    ns1:e5899034 "1914" ;
+    ns1:fedc3b9d "1963" ;
+    ns1:ff86a82b "1962 (건국공로훈장)" ;
+    ns1:ffda07cd "1905" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P002> dc:title "Helen Lee Ahn" ;
+    ns1:0726e204 "1902년 9월 4일(결혼 다음날)" ;
+    ns1:11dcee38 "제10대 충무 단장 (표기 그대로 '충무')" ;
+    ns1:2fa4937c "1884년 4월" ;
+    ns1:556b5b26 "10월 14일" ;
+    ns1:5e093dc5 "1902년 9월4일" ;
+    ns1:d9d314c7 "제6대 총단장" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P003> dc:title "Philip Ahn" ;
+    ns1:c1d04934 "dropped out after completion of his second year" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P004> dc:title "Philson Ahn" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P005> dc:title "Susan Ahn Cuddy" ;
+    ns1:81aa5bc8 "1915-2015" ;
+    ns1:90d6a5e2 "San Diego State College (graduated 1940)" ;
+    ns1:e08ac2bb "the first Korean American woman in the U.S. Navy" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P006> dc:title "Soorah Ahn Buffum" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P007> dc:title "Ralph Ahn" ;
+    ns1:2a3ccd57 "5명" ;
+    ns1:2c8f2567 "4자녀 (안필영은 사진에 없음)" ;
+    ns1:3355ef36 "3남 2녀" ;
+    ns1:42c94939 "5남매" ;
+    ns1:60ed0ebe "36세" ;
+    ns1:67003161 "sibling (child of same parents)" ;
+    ns1:78e4e2fb "1938" ;
+    ns1:a3e2a6cb "유복자" ;
+    ns1:b02b9877 "93살" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P008> dc:title "Frank Cuddy" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P009> dc:title "Philip Cuddy" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P010> dc:title "An Heung-guk" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P011> dc:title "Hwang" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P012> dc:title "Yi Seok-gwan" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P013> dc:title "Paula Daniels" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P020> dc:title "Horace Grant Underwood" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P021> dc:title "Emma Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P022> dc:title "Bing Crosby" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P023> dc:title "Soo Wong" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P024> dc:title "Yi Kap" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P025> dc:title "F. S. Miller" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P101> dc:title "No Baek-rin" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P102> dc:title "Kim Chong-lim" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P103> dc:title "Frank K. Bryant" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P104> dc:title "Oh Rim-ha" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P105> dc:title "Woo Byung-ok" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P106> dc:title "Lee Yong-sun" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P107> dc:title "Lee Cho" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P108> dc:title "Park Hee-sung" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P109> dc:title "Park Hee-sung (philosopher)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P110> dc:title "Lee Yong-keun" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P111> dc:title "Han Jang-ho" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P112> dc:title "Jang Byung-hoon" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P113> dc:title "Lee Yong-sik" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P114> dc:title "Yun Byung-gu" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P115> dc:title "Kwak Rim-dae" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P116> dc:title "Van Bernard" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P117> dc:title "Alice Paik" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P121> dc:title "Lee Jae-su" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P122> dc:title "Shin Kwang-hee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P125> dc:title "Korea (daughter)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P126> dc:title "Foster M. Porter" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P127> dc:title "Philip B. Cross" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P190> dc:title "Lee Myung-hwa" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P201> dc:title "Syngman Rhee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P202> dc:title "Park Yong-man" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P203> dc:title "Kim Kyu-sik" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P301> dc:title "Susan Chun Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P302> dc:title "Henry Dongbin Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P303> dc:title "K. S. Lyu" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P304> dc:title "Timothy I. Wee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P305> dc:title "Daisy Chun Rhodes" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P306> dc:title "Harry Yu" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P307> dc:title "Mollie Hong Min" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P308> dc:title "Chan Ho Min" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P309> dc:title "Chun Young Taik" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P310> dc:title "Dorothy Bok Yuen Park Kataoka" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P311> dc:title "Roberta W. S. Chang" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P312> dc:title "Duk Hee Lee Murabayashi" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P313> dc:title "Ho Young Ham" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P314> dc:title "Hannah Chur Ham" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P315> dc:title "Tai Young Hahm" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P316> dc:title "An Chunggŭn" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P317> dc:title "Itō Hirobumi" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P318> dc:title "Young M. Park" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P319> dc:title "K. M. Chun" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P320> dc:title "Timothy Young Chu Choy" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P321> dc:title "Samuel Wha Young Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P322> dc:title "Dorothy Aihe Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P323> dc:title "Rose A. Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P324> dc:title "Ellen O.I. Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P325> dc:title "Stella O.H. Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/person/P326> dc:title "James Terry Craig" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/place/ahn-family-house> ns1:edbb3b28 "1960s" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/A01> ns1:08e15ab7 "1996 (GPT) / 값 없음 (Claude)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/A02> ns1:08e15ab7 "1996" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C01> ns1:129ae334 "Murabayashi, Duk Hee Lee; Hahn, Jeewon; Lee, Woo Joo Janice; Oh, Hyun-Jee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C02> ns1:129ae334 "Murabayashi, Duk Hee Lee; Lee, Chan" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C03> ns1:129ae334 "Murabayashi, Duk Hee Lee; Sung, Vivian; Oh, Hyun-Jee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C04> ns1:129ae334 "Murabayashi, Duk Hee Lee" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C06> ns1:196fad56 "1994-07-14" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C07> ns1:196fad56 "1994-06-04" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C12> ns1:2dd51411 "Susan Chun Lee Family Collection" ;
+    ns1:a3eb8918 "AM-014" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C13> ns1:0374aa00 "MS-20140" ;
+    ns1:2dd51411 "Susan Chun Lee Family Papers" ;
+    ns1:a3eb8918 "AM.014 (AM.014.01~M AM.014.09)" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C14> ns1:2dd51411 "Kook Min Hur of Hawaii Records" ;
+    ns1:a3eb8918 "AM-055" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/record/C15> ns1:2dd51411 "Kook Min Hur (Korean National Association) Records" ;
+    ns1:a3eb8918 "RG-20550" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/work/aviation-field-1920> ns1:828f398e "2/19/1920" ;
+    ns1:c1a473bc "Koreans to Have Aviation Field" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/flatEntity/work/van-bernard-1920> ns1:828f398e "2/26/1920" .
+
+ns1:0374aa00 rdfs:label "collection identifier in citation" .
+
+ns1:0726e204 rdfs:label "date of departure from Incheon" .
+
+ns1:08e15ab7 rdfs:label "date field" .
+
+ns1:0f1d58e6 rdfs:label "founding date" .
+
+ns1:112873ec rdfs:label "number of graduates through 1923" .
+
+ns1:11dcee38 rdfs:label "position in 대한(인)여자애국단" .
+
+ns1:129ae334 rdfs:label "compiler/author" .
+
+ns1:196fad56 rdfs:label "interview date field" .
+
+ns1:20c816b0 rdfs:label "number of students (per Willows Daily Journal, June 24, 1920)" .
+
+ns1:2a3ccd57 rdfs:label "number of children (본문)" .
+
+ns1:2c8f2567 rdfs:label "number of children in photo" .
+
+ns1:2dd51411 rdfs:label "collection title" .
+
+ns1:2fa4937c rdfs:label "birth date" .
+
+ns1:3355ef36 rdfs:label "number/composition of children" .
+
+ns1:398abaac rdfs:label "founding year" .
+
+ns1:42c94939 rdfs:label "number of children" .
+
+ns1:4c8183cd rdfs:label "year left for Riverside" .
+
+ns1:4fd3b822 rdfs:label "number of students (1920년 3월)" .
+
+ns1:556b5b26 rdfs:label "date of arrival in San Francisco" .
+
+ns1:5e093dc5 rdfs:label "date of coming to the US" .
+
+ns1:60ed0ebe rdfs:label "age in 1963" .
+
+ns1:60f69933 rdfs:label "first graduates" .
+
+ns1:67003161 rdfs:label "relation to Philip Ahn" .
+
+ns1:67149db5 rdfs:label "year and act" .
+
+ns1:6caad2e5 rdfs:label "date moved to Los Angeles" .
+
+ns1:6e7cb7c1 rdfs:label "number of students (1920년 6월)" .
+
+ns1:6eece837 rdfs:label "number of instructors" .
+
+ns1:7268d6e1 rdfs:label "receipt year" .
+
+ns1:7828e882 rdfs:label "number of pilots produced" .
+
+ns1:78e4e2fb rdfs:label "death year (as context for children)" .
+
+ns1:81aa5bc8 rdfs:label "birth-death dates in name heading" .
+
+ns1:828f398e rdfs:label "publication date of article" .
+
+ns1:90d6a5e2 rdfs:label "college attended" .
+
+ns1:98f7618d rdfs:label "years lived in Riverside" .
+
+ns1:a3e2a6cb rdfs:label "birth" .
+
+ns1:a3eb8918 rdfs:label "collection identifier" .
+
+ns1:ac32611a rdfs:label "number of students (no date given)" .
+
+ns1:b02b9877 rdfs:label "age at 73주년 광복절 행사 (8월 11일)" .
+
+ns1:b4fd194d rdfs:label "year moved to Riverside" .
+
+ns1:c1a473bc rdfs:label "article title" .
+
+ns1:c1d04934 rdfs:label "USC attendance" .
+
+ns1:d0e354d7 rdfs:label "closing date" .
+
+ns1:d7ee0e12 rdfs:label "year in Los Angeles from" .
+
+ns1:d9d314c7 rdfs:label "position in 대한여자애국단" .
+
+ns1:d9e5f60b rdfs:label "founding / opening date" .
+
+ns1:e08ac2bb rdfs:label "'first' claim" .
+
+ns1:e34e93f4 rdfs:label "number of Korean pilots hired (as instructors)" .
+
+ns1:e5899034 rdfs:label "year moved to Los Angeles" .
+
+ns1:edbb3b28 rdfs:label "decade USC purchased the house" .
+
+ns1:f31d8e19 rdfs:label "number of directors and instructors" .
+
+ns1:fedc3b9d rdfs:label "receipt year (photo caption)" .
+
+ns1:ff86a82b rdfs:label "conferral year" .
+
+ns1:ffda07cd rdfs:label "year settled in Riverside" .
+

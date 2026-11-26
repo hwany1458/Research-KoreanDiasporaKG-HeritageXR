@@ -1,0 +1,13 @@
+entries                            2283 | 3409 | 3290 | 4424
+quotes exact/nfc/space/foot/none   (2196, 31, 46, 0, 10) | (3300, 33, 39, 0, 37) | (3249, 27, 9, 0, 5) | (4411, 0, 1, 0, 12)
+values verbatim %                  99.2 | 99.1 | 99.2 | 99.8
+dates labelled                     (858, 966, 88.8) | (1158, 1209, 95.8) | (1145, 1206, 94.9) | (303, 1306, 23.2)
+identity returned/quoted exact     (10, 10) | (33, 30) | (28, 28) | (27, 27)
+processed/present                  (431, 401) | (431, 401) | (431, 401) | (431, 401)
+exact/longer/unified/not           (294, 25, 5, 77) | (337, 25, 4, 35) | (322, 30, 4, 45) | (335, 36, 1, 29)
+intact share                       0.796 | 0.903 | 0.878 | 0.925
+CP kept/unified/not                (0, 5, 1) | (0, 4, 2) | (0, 4, 2) | (4, 0, 2)
+joint kept/split/none              (5, 1, 0) | (1, 5, 0) | (5, 1, 0) | (3, 2, 1)
+omitted: pen names                 (12, 25) | (13, 26) | (9, 24) | (5, 26)
+omitted: reference/only forms      (32, 202) | (9, 205) | (9, 201) | (12, 205)
+items with no names                ['A06'] | ['A08'] | ['A08', 'A15'] | ['A08']

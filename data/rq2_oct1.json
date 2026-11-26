@@ -1,0 +1,2627 @@
+{
+ "rows": [
+  {
+   "k": 1,
+   "n": 1,
+   "item": "A01",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "San Diego State College (graduated 1940)",
+   "obj_is_uri": false,
+   "prop": "college attended",
+   "val": "San Diego State College (graduated 1940)",
+   "role": "Description",
+   "quote": "She attended San Diego State College and graduated with a degree in sociology in 1940.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ],
+    "gpt": [
+     "uncertain",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 1,
+   "n": 2,
+   "item": "A02",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "UC Irvine",
+   "obj_is_uri": false,
+   "prop": "college attended",
+   "val": "UC Irvine",
+   "role": "Description",
+   "quote": "She attended UC Irvine.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 3,
+   "n": 3,
+   "item": "A01",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1915-2015",
+   "obj_is_uri": false,
+   "prop": "birth-death dates in name heading",
+   "val": "1915-2015",
+   "role": "Subject/Name heading",
+   "quote": "Cuddy, Susan Ahn, 1915-2015",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 3,
+   "n": 4,
+   "item": "A02",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1915-",
+   "obj_is_uri": false,
+   "prop": "birth-death dates in name heading",
+   "val": "1915-",
+   "role": "Interviewee",
+   "quote": "Interviewee: Cuddy, Susan Ahn, 1915-",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 4,
+   "n": 5,
+   "item": "A01",
+   "subj": "record/A01",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1996 (GPT) / 값 없음 (Claude)",
+   "obj_is_uri": false,
+   "prop": "date field",
+   "val": "1996 (GPT) / 값 없음 (Claude)",
+   "role": "Date Created and/or Issued",
+   "quote": "(두 차례 조회 모두 이 필드에 값이 없다고 보고: \"EMPTY/ABSENT\", \"no value provided; field is absent\")",
+   "status": "unreviewed",
+   "revs": {}
+  },
+  {
+   "k": 4,
+   "n": 6,
+   "item": "A02",
+   "subj": "record/A02",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1996",
+   "obj_is_uri": false,
+   "prop": "date field",
+   "val": "1996",
+   "role": "Publication date",
+   "quote": "Publication date: 1996",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 4,
+   "n": 7,
+   "item": "A02",
+   "subj": "record/A02",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1996",
+   "obj_is_uri": false,
+   "prop": "date field",
+   "val": "1996",
+   "role": "Year",
+   "quote": "Year: 1996",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 4,
+   "n": 8,
+   "item": "A02",
+   "subj": "record/A02",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "2014-04-10 21:47:36",
+   "obj_is_uri": false,
+   "prop": "date field",
+   "val": "2014-04-10 21:47:36",
+   "role": "Addeddate",
+   "quote": "Addeddate: 2014-04-10 21:47:36",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 6,
+   "n": 9,
+   "item": "A03",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/kinOf",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003",
+   "obj_is_uri": true,
+   "prop": "relation to Philip Ahn",
+   "val": "sibling (child of same parents)",
+   "role": null,
+   "quote": "her children (Philip, Philson, Susan, Soorah and Ralph)",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ],
+    "gpt": [
+     "uncertain",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 6,
+   "n": 10,
+   "item": "A07",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/kinOf",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003",
+   "obj_is_uri": true,
+   "prop": "relation to Philip Ahn",
+   "val": "son",
+   "role": "Acquisition information",
+   "quote": "Gift of Ralph Ahn, Philip Ahn's son, 1988.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 6,
+   "n": 11,
+   "item": "A16",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/kinOf",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003",
+   "obj_is_uri": true,
+   "prop": "relation to Philip Ahn",
+   "val": "younger brother",
+   "role": null,
+   "quote": "Ralph Ahn이 쓴 큰형님 Philip Ahn",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 12,
+   "item": "A13",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "36세",
+   "obj_is_uri": false,
+   "prop": "age in 1963",
+   "val": "36세",
+   "role": "당시",
+   "quote": "1963년 막내 안필영(당시 36세)과 함께 61년 만에 고국을 방문하였으며 남편을 대신해 대한민국 정부로부터 대한민국장을 추서 받았다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 13,
+   "item": "A13",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "1938",
+   "obj_is_uri": false,
+   "prop": "death year (as context for children)",
+   "val": "1938",
+   "role": "서거",
+   "quote": "1938년 안창호가 서거한 이래 5남매를 키우며 재미한인사회의 존경을 받았다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 14,
+   "item": "A13",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "3남 2녀",
+   "obj_is_uri": false,
+   "prop": "number/composition of children",
+   "val": "3남 2녀",
+   "role": "슬하에",
+   "quote": "슬하에 3남 2녀를 두었다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 15,
+   "item": "A13",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "5남매",
+   "obj_is_uri": false,
+   "prop": "number of children",
+   "val": "5남매",
+   "role": null,
+   "quote": "1938년 안창호가 서거한 이래 5남매를 키우며",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 16,
+   "item": "A16",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "유복자",
+   "obj_is_uri": false,
+   "prop": "birth",
+   "val": "유복자",
+   "role": "유복자로 태어나",
+   "quote": "▲ 도산 안창호 선생, 아내 이혜련 지사와 4자녀, 막내아들 안필영(미국이름은 랄프 안)은 유복자로 태어나 이 사진에는 없다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 17,
+   "item": "A16",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "93살",
+   "obj_is_uri": false,
+   "prop": "age at 73주년 광복절 행사 (8월 11일)",
+   "val": "93살",
+   "role": "나이",
+   "quote": "8월 11일, LA 가든스윗호텔에서 열린 73주년 광복절 행사에서 93살의 나이가 믿기지 않을 정도로 건강한 모습을 보인 도산 선생의 막내 아드님 안필영(미국이름 랄프 안)선생",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 18,
+   "item": "A16",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "4자녀 (안필영은 사진에 없음)",
+   "obj_is_uri": false,
+   "prop": "number of children in photo",
+   "val": "4자녀 (안필영은 사진에 없음)",
+   "role": "사진 캡션",
+   "quote": "▲ 도산 안창호 선생, 아내 이혜련 지사와 4자녀, 막내아들 안필영(미국이름은 랄프 안)은 유복자로 태어나 이 사진에는 없다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "uncertain",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "n": 19,
+   "item": "A16",
+   "subj": "person/P007",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "5명",
+   "obj_is_uri": false,
+   "prop": "number of children (본문)",
+   "val": "5명",
+   "role": "자녀",
+   "quote": "아내 이혜련 지사는 5명의 자녀를 홀로 키우며",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 20,
+   "item": "A03",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside",
+   "obj_is_uri": true,
+   "prop": "year moved to Riverside",
+   "val": "1904",
+   "role": "moved to",
+   "quote": "Ahn moved to Riverside, California in 1904, leading by example through hard work.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 21,
+   "item": "A04",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside",
+   "obj_is_uri": true,
+   "prop": "year settled in Riverside",
+   "val": "1905",
+   "role": "settled",
+   "quote": "The first Korean American community, Pachappa Camp, was formed in Riverside, where Ahn settled in 1905.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 22,
+   "item": "A11",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside",
+   "obj_is_uri": true,
+   "prop": "year moved to Riverside",
+   "val": "1903",
+   "role": "moved to",
+   "quote": "They arrived in San Francisco in 1902, moved to Riverside in 1903 and then to Los Angeles in 1914.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 23,
+   "item": "A17",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside",
+   "obj_is_uri": true,
+   "prop": "year left for Riverside",
+   "val": "1904",
+   "role": "left for",
+   "quote": "Faced with anti-Asian discrimination, in 1904, Ahn left for Riverside, known for its booming citrus industry in needing to make a living.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 24,
+   "item": "A17",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1905",
+   "obj_is_uri": false,
+   "prop": "founding year",
+   "val": "1905",
+   "role": "formed",
+   "quote": "In 1905, he formed the Pachappa Camp in Riverside, a distinctly Korean family-based settlement.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 25,
+   "item": "A18",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "late 1904 or early 1905",
+   "obj_is_uri": false,
+   "prop": "founding date",
+   "val": "late 1904 or early 1905",
+   "role": "founded",
+   "quote": "Pachappa Camp was initially known as Dosan's Republic and was founded sometime in late 1904 or early 1905.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 26,
+   "item": "A18",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside",
+   "obj_is_uri": true,
+   "prop": "years lived in Riverside",
+   "val": "1904-1907 and 1911-1913",
+   "role": "lived in",
+   "quote": "Ahn lived in Riverside more than five years, between 1904-1907 and 1911-1913, then moved his family to Los Angeles in late 1913.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 27,
+   "item": "A19",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "late 1904 or early 1905",
+   "obj_is_uri": false,
+   "prop": "founding date",
+   "val": "late 1904 or early 1905",
+   "role": "founded",
+   "quote": "Initially known as Dosan's Republic, Pachappa Camp was founded sometime in late 1904 or early 1905.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "n": 28,
+   "item": "A19",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside",
+   "obj_is_uri": true,
+   "prop": "years lived in Riverside",
+   "val": "1904-07 and 1911-13",
+   "role": "lived in",
+   "quote": "Ahn lived in Riverside more than five years, between 1904-07 and 1911-13, then moved his family to Los Angeles.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 9,
+   "n": 29,
+   "item": "A03",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/los-angeles",
+   "obj_is_uri": true,
+   "prop": "year in Los Angeles from",
+   "val": "1914",
+   "role": "remained in Los Angeles since",
+   "quote": "While his family remained in Los Angeles since 1914, Ahn relocated to Shanghai to serve as a minister in the newly formed Korean Provisional Government",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 9,
+   "n": 30,
+   "item": "A04",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/los-angeles",
+   "obj_is_uri": true,
+   "prop": "year moved to Los Angeles",
+   "val": "1914",
+   "role": "moved to",
+   "quote": "When Ahn and his family moved to Los Angeles in 1914, the Young Korean Academy's headquarters moved from San Francisco to Los Angeles.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 9,
+   "n": 31,
+   "item": "A11",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/los-angeles",
+   "obj_is_uri": true,
+   "prop": "year moved to Los Angeles",
+   "val": "1914",
+   "role": "moved … to",
+   "quote": "moved to Riverside in 1903 and then to Los Angeles in 1914.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 9,
+   "n": 32,
+   "item": "A18",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/residedAt",
+   "obj": "https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/los-angeles",
+   "obj_is_uri": true,
+   "prop": "date moved to Los Angeles",
+   "val": "late 1913",
+   "role": "moved his family to",
+   "quote": "then moved his family to Los Angeles in late 1913.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 11,
+   "n": 33,
+   "item": "A01",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "the first Korean American woman in the U.S. Navy",
+   "obj_is_uri": false,
+   "prop": "'first' claim",
+   "val": "the first Korean American woman in the U.S. Navy",
+   "role": "Description",
+   "quote": "This footage is an oral history of Susan Ahn Cuddy, who was born in Los Angeles and the first Korean American woman in the U.S. Navy.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 11,
+   "n": 34,
+   "item": "A02",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "the first Korean American woman in the U.S. Navy",
+   "obj_is_uri": false,
+   "prop": "'first' claim",
+   "val": "the first Korean American woman in the U.S. Navy",
+   "role": "Description",
+   "quote": "This footage is an oral history of Susan Ahn Cuddy, who was born in Los Angeles and the first Korean American woman in the U.S. Navy.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 11,
+   "n": 35,
+   "item": "A06",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "the first ever Asian-American woman to join the U.S. Navy",
+   "obj_is_uri": false,
+   "prop": "'first' claim",
+   "val": "the first ever Asian-American woman to join the U.S. Navy",
+   "role": "Biography (Philip Ahn)",
+   "quote": "Ahn was the oldest of two brothers and two sisters, one of whom was Susan Ahn Cuddy, the first ever Asian-American woman to join the U.S. Navy.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 11,
+   "n": 36,
+   "item": "A09",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "the first Asian American in the Navy (+ the first female gunnery officer)",
+   "obj_is_uri": false,
+   "prop": "'first' claim",
+   "val": "the first Asian American in the Navy (+ the first female gunnery officer)",
+   "role": "Description",
+   "quote": "She was both the first Asian American in the Navy as well as the first female gunnery officer before being transferred to Naval Intelligence in 1943.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 11,
+   "n": 37,
+   "item": "A09",
+   "subj": "person/P005",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "one of the first Korean-American women to attend university",
+   "obj_is_uri": false,
+   "prop": "'first' claim (university)",
+   "val": "one of the first Korean-American women to attend university",
+   "role": "Description",
+   "quote": "She studied Sociology at San Diego State University as one of the first Korean-American women to attend university.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 12,
+   "n": 38,
+   "item": "A12",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1884년 4월",
+   "obj_is_uri": false,
+   "prop": "birth date",
+   "val": "1884년 4월",
+   "role": "생년월일",
+   "quote": "생년월일 : 1884년 4월",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 12,
+   "n": 39,
+   "item": "A13",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1884년(고종 21) 4월 21일",
+   "obj_is_uri": false,
+   "prop": "birth date",
+   "val": "1884년(고종 21) 4월 21일",
+   "role": "출생 연도",
+   "quote": "1884년 4월 21일 평남 강서군(江西郡) 보림면(普林面) 화학리(和鶴里)에서 서당 훈장인 이석관(李錫觀)의 2남 2녀 중 장녀로 출생하였다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 13,
+   "n": 40,
+   "item": "A12",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "제10대 충무 단장 (표기 그대로 '충무')",
+   "obj_is_uri": false,
+   "prop": "position in 대한(인)여자애국단",
+   "val": "제10대 충무 단장 (표기 그대로 '충무')",
+   "role": "단장",
+   "quote": "1919년 8월5일 대한인여자애국단 창단회원 / 1946년까지 임원, 재무, 제10대 충무 단장",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 13,
+   "n": 41,
+   "item": "A13",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "제6대 총단장",
+   "obj_is_uri": false,
+   "prop": "position in 대한여자애국단",
+   "val": "제6대 총단장",
+   "role": "선출",
+   "quote": "1946년 1월 6일 대한인국민회 총회관에서 열린 신년도 첫 총회임원회에서 대한여자애국단 제6대 총단장에 선출되었다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "support",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 13,
+   "n": 42,
+   "item": "A15",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "제6대 총단장",
+   "obj_is_uri": false,
+   "prop": "position in 대한여자애국단",
+   "val": "제6대 총단장",
+   "role": "선출",
+   "quote": "1946년 1월 6일 혜련은 대한인국민회 총회관에서 열린 신년도 첫 총회임원회에서 대한여자애국단 제6대 총단장에 선출되었다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 14,
+   "n": 43,
+   "item": "A13",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1963 대한민국장",
+   "obj_is_uri": false,
+   "prop": "year and act",
+   "val": "1963 대한민국장",
+   "role": "추서 받았다",
+   "quote": "1963년 막내 안필영(당시 36세)과 함께 61년 만에 고국을 방문하였으며 남편을 대신해 대한민국 정부로부터 대한민국장을 추서 받았다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "uncertain",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 14,
+   "n": 44,
+   "item": "A15",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1962 (건국공로훈장)",
+   "obj_is_uri": false,
+   "prop": "conferral year",
+   "val": "1962 (건국공로훈장)",
+   "role": "추서",
+   "quote": "1962년 정부는 도산에게 건국공로훈장을 추서하였다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 14,
+   "n": 45,
+   "item": "A15",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1963",
+   "obj_is_uri": false,
+   "prop": "receipt year",
+   "val": "1963",
+   "role": "전달받았고",
+   "quote": "1963년 혜련은 61년만에 고국을 방문하여 남편의 훈장을 전달받았고",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 14,
+   "n": 46,
+   "item": "A15",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1963",
+   "obj_is_uri": false,
+   "prop": "receipt year (photo caption)",
+   "val": "1963",
+   "role": "전달받는 (캡션)",
+   "quote": "안창호의 건국공로훈장을 전달받는 이혜련(1963)",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 14,
+   "n": 47,
+   "item": "A16",
+   "subj": "person/P001",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1962년 (대한민국장)",
+   "obj_is_uri": false,
+   "prop": "conferral year",
+   "val": "1962년 (대한민국장)",
+   "role": "받은",
+   "quote": "남편인 안창호 선생이 1962년에 대한민국장을 받은데 견주어",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: GPT 단독"
+    ]
+   }
+  },
+  {
+   "k": 15,
+   "n": 48,
+   "item": "A12",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1902년 9월4일",
+   "obj_is_uri": false,
+   "prop": "date of coming to the US",
+   "val": "1902년 9월4일",
+   "role": "미국에 온 연도",
+   "quote": "미국에 온 연도: 1902년 9월4일",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 15,
+   "n": 49,
+   "item": "A13",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "10월 14일",
+   "obj_is_uri": false,
+   "prop": "date of arrival in San Francisco",
+   "val": "10월 14일",
+   "role": "샌프란시스코 도착",
+   "quote": "1902년 9월 3일 제중원에서 혼인하고 그 다음날 미국으로 떠나 10월 14일 샌프란시스코에 도착하였다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: GPT 단독"
+    ]
+   }
+  },
+  {
+   "k": 15,
+   "n": 50,
+   "item": "A15",
+   "subj": "person/P002",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1902년 9월 4일(결혼 다음날)",
+   "obj_is_uri": false,
+   "prop": "date of departure from Incheon",
+   "val": "1902년 9월 4일(결혼 다음날)",
+   "role": "인천을 출발",
+   "quote": "1902년 9월 3일 … 결혼하였고, 다음날 부부는 인천을 출발하여",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 16,
+   "n": 51,
+   "item": "A06",
+   "subj": "person/P003",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "dropped out after completion of his second year",
+   "obj_is_uri": false,
+   "prop": "USC attendance",
+   "val": "dropped out after completion of his second year",
+   "role": "dropped out",
+   "quote": "He was discovered for his first film role (\"The General Died at Dawn\", 1936) while on campus and subsequently dropped out after completion of his second year in order to seriously pursue acting.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 16,
+   "n": 52,
+   "item": "A07",
+   "subj": "person/P003",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "briefly attended … for acting",
+   "obj_is_uri": false,
+   "prop": "USC attendance",
+   "val": "briefly attended … for acting",
+   "role": "attended",
+   "quote": "He briefly attended the University of Southern California for acting.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: 두 검수 일치"
+    ],
+    "gpt": [
+     "uncertain",
+     "GPT check (N = value was a paraphrase; quote verified separately)"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 53,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년 2월 20일",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년 2월 20일",
+   "role": "설립",
+   "quote": "1920년 2월 20일 미국 캘리포니아 윌로우스에 설립되어",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 54,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년 7월 5일",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년 7월 5일",
+   "role": "공식 개교일",
+   "quote": "공식 개교일은 1920년 7월 5일",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 55,
+   "item": "B04",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년(일자 없음)",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년(일자 없음)",
+   "role": "창립",
+   "quote": "1920년 대한민국 임시정부와 미주 동포사회가 창립한",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 56,
+   "item": "B04",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년 7월 5일",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년 7월 5일",
+   "role": "개교",
+   "quote": "1920년 7월 5일 '한인비행사양성소'라는 교명으로 개교하고",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 57,
+   "item": "B08",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년 2월 20일",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년 2월 20일",
+   "role": "설립이 추진되었다",
+   "quote": "1920년 2월 20일 … 윌로우스 한인비행사양성소 설립이 추진되었다",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 58,
+   "item": "B08",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년 7월 5일",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년 7월 5일",
+   "role": "개교식",
+   "quote": "1920년 7월 5일 … 성대한 개교식을 개최",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 28,
+   "n": 59,
+   "item": "B09",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920년 2월 20일",
+   "obj_is_uri": false,
+   "prop": "founding / opening date",
+   "val": "1920년 2월 20일",
+   "role": "설립",
+   "quote": "1920년 2월 20일 캘리포니아주 윌로스에 비행사양성소를 설립했다",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 29,
+   "n": 60,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "오림하·우병옥·이용선·이초",
+   "obj_is_uri": false,
+   "prop": "first graduates",
+   "val": "오림하·우병옥·이용선·이초",
+   "role": "제1회로 졸업",
+   "quote": "1920년 7월 7일 오림하 · 우병옥 · 이용선 · 이초 등 4명이 제1회로 졸업하여",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 29,
+   "n": 61,
+   "item": "B04",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "우병옥·오림하·이용식·이초",
+   "obj_is_uri": false,
+   "prop": "first graduates",
+   "val": "우병옥·오림하·이용식·이초",
+   "role": "첫 졸업생",
+   "quote": "우병옥·오림하·이용식·이초 등 4명이 첫 졸업생이 되었다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 29,
+   "n": 62,
+   "item": "B08",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "우병옥·오림하·이용식·이초",
+   "obj_is_uri": false,
+   "prop": "first graduates",
+   "val": "우병옥·오림하·이용식·이초",
+   "role": "졸업생",
+   "quote": "우병옥·오림하·이용식·이초 등 4명은 7월 7일 졸업생이 되자마자",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 30,
+   "n": 63,
+   "item": "B09",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "미국인 기술자 1인과 비행사 6명",
+   "obj_is_uri": false,
+   "prop": "number of instructors",
+   "val": "미국인 기술자 1인과 비행사 6명",
+   "role": "설립 초기 / 교관",
+   "quote": "설립 초기에는 비행기 2대, 미국인 기술자 1인과 비행사 6명을 교관으로 하였으나 생각했던 것만큼 큰 호응을 얻지는 못했다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 30,
+   "n": 64,
+   "item": "B17",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "nine",
+   "obj_is_uri": false,
+   "prop": "number of directors and instructors",
+   "val": "nine",
+   "role": "directors and instructors",
+   "quote": "The nine directors and instructors were led by Bryant, while the Korean instructors included Lee Yong-sun, Oh Im-ha, Lee Cho, Noh Jung-min, Park Nak-sun, and Woo Byung-ok.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 30,
+   "n": 65,
+   "item": "B17",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "six Korean pilots",
+   "obj_is_uri": false,
+   "prop": "number of Korean pilots hired (as instructors)",
+   "val": "six Korean pilots",
+   "role": "hired",
+   "quote": "They also hired American instructor Psian for a monthly salary of $500 and six Korean pilots, including Han Jang-ho, who had graduated with high honors from Redwood Aviation School.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 31,
+   "n": 66,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "24명",
+   "obj_is_uri": false,
+   "prop": "number of students (1920년 3월)",
+   "val": "24명",
+   "role": "1920년 3월",
+   "quote": "1920년 3월 이 비행기학교의 학생은 김전 · 김태선 · … · 홍종만 등 24명이었고",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 31,
+   "n": 67,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "30명",
+   "obj_is_uri": false,
+   "prop": "number of students (1920년 6월)",
+   "val": "30명",
+   "role": "그 해 6월 / 증가",
+   "quote": "그 해 6월에는 30명으로 증가하였다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 31,
+   "n": 68,
+   "item": "B17",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "30 students",
+   "obj_is_uri": false,
+   "prop": "number of students (per Willows Daily Journal, June 24, 1920)",
+   "val": "30 students",
+   "role": "According to the June 24, 1920, edition of the Willows Daily Journal",
+   "quote": "According to the June 24, 1920, edition of the Willows Daily Journal, the school had 30 students, and instructor Bryant, formerly of Redwood Aviation School, taught there.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 31,
+   "n": 69,
+   "item": "B17",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "28 students",
+   "obj_is_uri": false,
+   "prop": "number of students (no date given)",
+   "val": "28 students",
+   "role": null,
+   "quote": "The school had 28 students, both American and foreign-born.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 31,
+   "n": 70,
+   "item": "B17",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "25 students",
+   "obj_is_uri": false,
+   "prop": "number of students (no date given)",
+   "val": "25 students",
+   "role": null,
+   "quote": "The school had 25 students, each paying $150 in tuition.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 32,
+   "n": 71,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1921년 4월",
+   "obj_is_uri": false,
+   "prop": "closing date",
+   "val": "1921년 4월",
+   "role": "폐소",
+   "quote": "1920년 2월 20일 미국 캘리포니아 윌로우스에 설립되어 1921년 4월 폐소한 학교.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 32,
+   "n": 72,
+   "item": "B03",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "77명",
+   "obj_is_uri": false,
+   "prop": "number of graduates through 1923",
+   "val": "77명",
+   "role": "졸업생을 배출",
+   "quote": "1921년 4월 대한인비행가양성소는 폐소하였지만, 비행 학생들의 다른 비행학교로의 유학은 계속되었다. 1922년 학생수 41명을 기록하였고, 1923년 11명의 졸업생을 포함하여 1923년까지 77명의 졸업생을 배출하였다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 32,
+   "n": 73,
+   "item": "B05",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1921년 4월 중순경",
+   "obj_is_uri": false,
+   "prop": "closing date",
+   "val": "1921년 4월 중순경",
+   "role": "문을 닫고",
+   "quote": "1920년 11월 초 추수기에 대홍수가 불어닥치자 그의 벼농장도 큰 피해를 입게 되었으며 비행사양성소는 1921년 4월 중순경 문을 닫고 말았다.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 32,
+   "n": 74,
+   "item": "B11",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "a year later (after February 20, 1920)",
+   "obj_is_uri": false,
+   "prop": "closing date",
+   "val": "a year later (after February 20, 1920)",
+   "role": "shut down",
+   "quote": "The school shut down a year later, ended by a flood that wiped out Chong-lim's fortune, therefore leaving the school unsupported financially.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 32,
+   "n": 75,
+   "item": "B18",
+   "subj": "org/willows",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "77 pilots until 1923",
+   "obj_is_uri": false,
+   "prop": "number of pilots produced",
+   "val": "77 pilots until 1923",
+   "role": "produced",
+   "quote": "The school produced 77 pilots until 1923.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 33,
+   "n": 76,
+   "item": "B01",
+   "subj": "work/van-bernard-1920",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "2/26/1920",
+   "obj_is_uri": false,
+   "prop": "publication date of article",
+   "val": "2/26/1920",
+   "role": null,
+   "quote": "Van Bernard Sees Menace in Korean Flying School 2/26/1920",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 33,
+   "n": 77,
+   "item": "B03",
+   "subj": "work/van-bernard-1920",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920.2.20",
+   "obj_is_uri": false,
+   "prop": "publication date of article",
+   "val": "1920.2.20",
+   "role": "참고문헌",
+   "quote": "Van Bernard sees menace in Korean flying school(Willows Daily Journal, 1920.2.20)",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 34,
+   "n": 78,
+   "item": "B01",
+   "subj": "work/aviation-field-1920",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "2/19/1920",
+   "obj_is_uri": false,
+   "prop": "publication date of article",
+   "val": "2/19/1920",
+   "role": null,
+   "quote": "Koreans to Have Aviation Field 2/19/1920",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 34,
+   "n": 79,
+   "item": "B01",
+   "subj": "work/aviation-field-1920",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Koreans to Have Aviation Field",
+   "obj_is_uri": false,
+   "prop": "article title",
+   "val": "Koreans to Have Aviation Field",
+   "role": null,
+   "quote": "Koreans to Have Aviation Field 2/19/1920",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 34,
+   "n": 80,
+   "item": "B03",
+   "subj": "work/aviation-field-1920",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1920.2.19",
+   "obj_is_uri": false,
+   "prop": "publication date of article",
+   "val": "1920.2.19",
+   "role": "참고문헌",
+   "quote": "Korean to have aviation field(Willows Daily Journal, 1920.2.19)",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 34,
+   "n": 81,
+   "item": "B03",
+   "subj": "work/aviation-field-1920",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Korean to have aviation field",
+   "obj_is_uri": false,
+   "prop": "article title",
+   "val": "Korean to have aviation field",
+   "role": "참고문헌",
+   "quote": "Korean to have aviation field(Willows Daily Journal, 1920.2.19)",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 82,
+   "item": "C12",
+   "subj": "record/C12",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "AM-014",
+   "obj_is_uri": false,
+   "prop": "collection identifier",
+   "val": "AM-014",
+   "role": "Reference Number",
+   "quote": "Reference Number: AM-014",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 83,
+   "item": "C12",
+   "subj": "record/C12",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Susan Chun Lee Family Collection",
+   "obj_is_uri": false,
+   "prop": "collection title",
+   "val": "Susan Chun Lee Family Collection",
+   "role": "page title",
+   "quote": "014 Susan Chun Lee Family Collection – Center for Korean Studies",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 84,
+   "item": "C13",
+   "subj": "record/C13",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "AM.014 (AM.014.01~M AM.014.09)",
+   "obj_is_uri": false,
+   "prop": "collection identifier",
+   "val": "AM.014 (AM.014.01~M AM.014.09)",
+   "role": "Identifier",
+   "quote": "Identifier: AM.014 (AM.014.01~M AM.014.09)",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 85,
+   "item": "C13",
+   "subj": "record/C13",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "MS-20140",
+   "obj_is_uri": false,
+   "prop": "collection identifier in citation",
+   "val": "MS-20140",
+   "role": "Preferred Citation",
+   "quote": "Preferred Citation: Susan Chun Lee Family Papers, MS-20140, Center for Korean Studies, University of Hawaiʻi at Mānoa.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 86,
+   "item": "C13",
+   "subj": "record/C13",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Susan Chun Lee Family Papers",
+   "obj_is_uri": false,
+   "prop": "collection title",
+   "val": "Susan Chun Lee Family Papers",
+   "role": "Finding Aid for",
+   "quote": "Finding Aid for Susan Chun Lee Family Papers",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 87,
+   "item": "C14",
+   "subj": "record/C14",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "AM-055",
+   "obj_is_uri": false,
+   "prop": "collection identifier",
+   "val": "AM-055",
+   "role": "Reference Number",
+   "quote": "Reference Number: AM-055",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 88,
+   "item": "C14",
+   "subj": "record/C14",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Kook Min Hur of Hawaii Records",
+   "obj_is_uri": false,
+   "prop": "collection title",
+   "val": "Kook Min Hur of Hawaii Records",
+   "role": "page title",
+   "quote": "055 Kook Min Hur of Hawaii Records – Center for Korean Studies",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 89,
+   "item": "C15",
+   "subj": "record/C15",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "RG-20550",
+   "obj_is_uri": false,
+   "prop": "collection identifier",
+   "val": "RG-20550",
+   "role": null,
+   "quote": "RG-20550 Kook Min Hur (Korean National Association) Records Creator: Do Young Park, Created in 3/23/2021, Revised in 11/4/2021",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 43,
+   "n": 90,
+   "item": "C15",
+   "subj": "record/C15",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Kook Min Hur (Korean National Association) Records",
+   "obj_is_uri": false,
+   "prop": "collection title",
+   "val": "Kook Min Hur (Korean National Association) Records",
+   "role": null,
+   "quote": "RG-20550 Kook Min Hur (Korean National Association) Records",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 44,
+   "n": 91,
+   "item": "C01",
+   "subj": "record/C01",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Hahn, Jeewon; Lee, Woo Joo Janice",
+   "obj_is_uri": false,
+   "prop": "compiler/author",
+   "val": "Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Hahn, Jeewon; Lee, Woo Joo Janice",
+   "role": "Authors",
+   "quote": "Authors: Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Hahn, Jeewon; Lee, Woo Joo Janice",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 44,
+   "n": 92,
+   "item": "C03",
+   "subj": "record/C03",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/describedAs",
+   "obj": "Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Sung, Vivian",
+   "obj_is_uri": false,
+   "prop": "compiler/author",
+   "val": "Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Sung, Vivian",
+   "role": "Authors",
+   "quote": "Authors: Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Sung, Vivian",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 45,
+   "n": 93,
+   "item": "C01",
+   "subj": "event/korean-immigration-hawaii",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1903 to late 1905",
+   "obj_is_uri": false,
+   "prop": "immigration (arrival) period",
+   "val": "1903 to late 1905",
+   "role": "arriving",
+   "quote": "This list of Korean passengers arriving in Honolulu by steamship from 1903 to late 1905 was compiled from microfilmed copies of passenger manifests held by the National Archives and Records Administration.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 45,
+   "n": 94,
+   "item": "C17",
+   "subj": "event/korean-immigration-hawaii",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1903–1905",
+   "obj_is_uri": false,
+   "prop": "immigration period",
+   "val": "1903–1905",
+   "role": "came to Hawai'i",
+   "quote": "Twenty-five descendents of the first Korean immigrants who came to Hawai'i between 1903 and 1905",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 45,
+   "n": 95,
+   "item": "C18",
+   "subj": "event/korean-immigration-hawaii",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1902~1905",
+   "obj_is_uri": false,
+   "prop": "immigration period",
+   "val": "1902~1905",
+   "role": "(list item title)",
+   "quote": "Lists of Surviving Korean Immigrants and dependents to Hawaii – 1902~1905",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 46,
+   "n": 96,
+   "item": "C06",
+   "subj": "record/C06",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1994-07-14",
+   "obj_is_uri": false,
+   "prop": "interview date field",
+   "val": "1994-07-14",
+   "role": "Date (display) / dc.date.issued (full record)",
+   "quote": "dc.date.issued 1994-07-14",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 46,
+   "n": 97,
+   "item": "C07",
+   "subj": "record/C07",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1994-06-04",
+   "obj_is_uri": false,
+   "prop": "interview date field",
+   "val": "1994-06-04",
+   "role": "Date (display) / dc.date.issued (full record)",
+   "quote": "dc.date.issued 1994-06-04",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude 단독(GPT 미검수)"
+    ]
+   }
+  },
+  {
+   "k": 48,
+   "n": 98,
+   "item": "A03",
+   "subj": "place/ahn-family-house",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1960s",
+   "obj_is_uri": false,
+   "prop": "decade USC purchased the house",
+   "val": "1960s",
+   "role": "purchased and incorporated",
+   "quote": "USC purchased and incorporated the structure during a period of campus expansion in the 1960s.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  },
+  {
+   "k": 48,
+   "n": 99,
+   "item": "A11",
+   "subj": "place/ahn-family-house",
+   "pred": "https://hwany1458.github.io/korean-diaspora-kg/kdc/datedEvent",
+   "obj": "1980s",
+   "obj_is_uri": false,
+   "prop": "decade USC purchased the house",
+   "val": "1980s",
+   "role": "purchased and incorporated",
+   "quote": "USC purchased and incorporated the structure during a period of campus expansion in the 1980s.",
+   "status": "supported",
+   "revs": {
+    "claude": [
+     "support",
+     "value and quote checked against source"
+    ],
+    "final": [
+     "support",
+     "cross-check: Claude·GPT"
+    ]
+   }
+  }
+ ],
+ "dis": {
+  "1": {
+   "verdict": "확인",
+   "type": "c2",
+   "comment": "같은 구술사 기록의 설명문이 Calisphere(A01)에서는 \"San Diego State College\"(1940 졸업), Internet Archive(A02)에서는 \"UC Irvine\"으로 끝난다.",
+   "cross": "두 검수 일치"
+  },
+  "11": {
+   "verdict": "확인",
+   "type": "b3",
+   "comment": "수산 안 커디의 '최초' 범위가 A01·A02 \"the first Korean American woman in the U.S. Navy\", A06 \"the first ever Asian-American woman to join the U.S. Navy\", A09 \"the first Asian American in the Navy\"로 민족 범주(한인/아시아계)와 성별 한정 여부에서 서로 다르다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "12": {
+   "verdict": "충돌아님",
+   "type": "a2",
+   "comment": "이혜련 생년월일은 A13 '1884년 4월 21일', A12 '1884년 4월'로 정밀도만 다를 뿐 상충하지 않는다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "13": {
+   "verdict": "다름",
+   "type": "c2",
+   "comment": "이혜련의 대한여자애국단 직위를 A13·A15는 '1946년 1월 6일 제6대 총단장에 선출'로, A12는 '제10대 충무 단장'(표기 그대로)으로 기술해 대수(6대/10대)와 직명이 다르다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "14": {
+   "verdict": "다름",
+   "type": "a1",
+   "comment": "안창호 서훈: A15는 1962년 건국공로훈장 추서·1963년 이혜련 전달, A16은 \"1962년에 대한민국장을 받은\", A13은 1963년 이혜련이 \"대한민국장을 추서 받았다\". 서훈 연도(1962/1963)와 행위(추서/전달)·훈장명이 출처마다 다르다.",
+   "cross": "GPT 추가 진술 반영"
+  },
+  "15": {
+   "verdict": "확인",
+   "type": "a1",
+   "comment": "A12 \"미국에 온 연도: 1902년 9월4일\"은 인천 출발일이며, A13은 \"그 다음날 미국으로 떠나 10월 14일 샌프란시스코에 도착\"이라 적는다 — 출발일이 도착 항목에 기록됨.",
+   "cross": "두 검수 일치(GPT 원문 인용)"
+  },
+  "16": {
+   "verdict": "확인",
+   "type": "c2",
+   "comment": "Philip Ahn의 USC 재학을 A07은 '연기를 위해 짧게 다녔다(briefly attended … for acting)'고, A06은 2학년을 마친 뒤 연기에 전념하려 중퇴했다고 기술해 재학 기간과 전공 성격이 다르게 서술된다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "28": {
+   "verdict": "다름",
+   "type": "a1",
+   "comment": "같은 두 날짜(1920.2.20, 1920.7.5)를 출처마다 \"설립·설립 추진·개교·공식 개교·창립\"으로 다르게 부른다. 단일 설립일 충돌이 아니라 사건 단계의 명명 차이다.",
+   "cross": "통합 검수(RQ1 단계)"
+  },
+  "29": {
+   "verdict": "확인",
+   "type": "c2",
+   "comment": "첫 졸업생 명단이 B03은 이용선, B04·B08은 이용식으로 다르다. 어느 쪽이 오기인지는 판단하지 않는다.",
+   "cross": "통합 검수(RQ1 단계)"
+  },
+  "3": {
+   "verdict": "충돌아님",
+   "type": "a2",
+   "comment": "A01 표목은 \"Cuddy, Susan Ahn, 1915-2015\"로 몰년을 닫았고 A02 Interviewee는 \"1915-\"로 열어 두었다. 서로 다른 몰년을 말한 것이 아니라 표목의 완결성(갱신) 차이다.",
+   "cross": "조정(GPT 채택)"
+  },
+  "30": {
+   "verdict": "다름",
+   "type": "b2",
+   "comment": "교관 규모는 B09가 설립 초기 '미국인 기술자 1인과 비행사 6명'을 교관으로 했다고 하고, B17은 'nine directors and instructors'로 적어 교장·임원이 포함되는지 여부에 따라 집계 범위가 다르다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "31": {
+   "verdict": "충돌아님",
+   "type": "a3",
+   "comment": "학생 수는 B03에 1920년 3월 24명에서 같은 해 6월 30명으로 늘었다고 적혀 있고, B17도 1920년 6월 24일자 Willows Daily Journal을 인용해 30명이라 하므로 두 자료는 서로 다른 시점의 수치다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "32": {
+   "verdict": "충돌아님",
+   "type": "a2",
+   "comment": "윌로스 양성소의 폐교는 B03 '1921년 4월 폐소', B05 '1921년 4월 중순경', B11 '1년 뒤'로 정밀도만 다를 뿐 일치하며, '1923년까지 77명'은 B03에 따르면 폐소 후 다른 비행학교 유학까지 포함한 누적 졸업생 수다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "33": {
+   "verdict": "확인",
+   "type": "c1",
+   "comment": "'Van Bernard Sees Menace in Korean Flying School' 기사 날짜가 B01(Calisphere)에는 2/26/1920, B03 참고문헌에는 1920.2.20으로 되어 있다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "34": {
+   "verdict": "다름",
+   "type": "c3",
+   "comment": "'Koreans to Have Aviation Field' 기사 날짜는 B01(2/19/1920)과 B03(1920.2.19)이 같고, 제목만 B03 참고문헌에서 단수형 'Korean to have aviation field'로 표기되어 있다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "4": {
+   "verdict": "충돌아님",
+   "type": "a1",
+   "comment": "GPT는 A01 \"Date Created and/or Issued\"에서 1996을 보고해 A02 \"Publication date: 1996\"과 값이 같다. 날짜 값은 일치하나 두 필드의 사건 의미(생성·발행)는 다르게 표시된다.",
+   "cross": "조정 — 사람 확인"
+  },
+  "43": {
+   "verdict": "확인",
+   "type": "c3",
+   "comment": "같은 컬렉션이 CKS 포트폴리오 페이지에서는 'AM-014 Susan Chun Lee Family Collection'·'AM-055 Kook Min Hur of Hawaii Records'로, 검색 도구 PDF에서는 'AM.014 Susan Chun Lee Family Papers'·'RG-20550 Kook Min Hur (Korean National Association) Records'로 식별자와 제목이 다르게 표기된다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "44": {
+   "verdict": "다름",
+   "type": "c3",
+   "comment": "편찬자 표기는 ScholarSpace 항목마다 다르다: C01은 4인(Oh, Murabayashi, Hahn, Lee), C03은 3인(Oh, Murabayashi, Sung)이고 C02·C04에는 저자 필드가 없다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "45": {
+   "verdict": "확인",
+   "type": "c1",
+   "comment": "초기 하와이 이민 시기가 C18(50/70주년 컬렉션)의 목록 제목에서는 '1902~1905'이고, C01(호놀룰루 도착 승객 명단)과 C17(Roberta Chang 면담 컬렉션)에서는 1903–1905로 적혀 있다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "46": {
+   "verdict": "충돌아님",
+   "type": "a1",
+   "comment": "C06과 C07은 모두 일자를 같은 필드(dc.date.issued, 화면 표시 라벨 'Date')에 기록하므로 두 항목 간 라벨 차이는 없다. 다만 두 항목 모두 면담 추정 일자를 발행일 필드에 저장한다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "48": {
+   "verdict": "확인",
+   "type": "c1",
+   "comment": "USC의 안창호 가옥 취득 시기를 A03은 \"1960s\", A11 표지석은 \"1980s\"로 적는다.",
+   "cross": "신규 — 두 검수 일치"
+  },
+  "6": {
+   "verdict": "확인",
+   "type": "b1",
+   "comment": "A07 기증 정보는 Ralph Ahn을 \"Philip Ahn's son\"으로, A03·A16은 형제로 기술한다.",
+   "cross": "두 검수 일치"
+  },
+  "7": {
+   "verdict": "다름",
+   "type": "c1",
+   "comment": "자녀 수는 충돌하지 않으며(A16 캡션 '4자녀'는 사진 속 인원이고 안필영은 사진에 없다고 명시, 본문 '5명의 자녀'; A13 '3남 2녀'·'5남매'), 실제 불일치는 안필영 출생 서술로서 A16은 '유복자로 태어나'라 하고 A13은 1963년 '당시 36세'이자 안창호가 1938년 서거했다고 적어 유복자 서술과 양립하지 않는다.",
+   "cross": "두 검수 일치"
+  },
+  "8": {
+   "verdict": "다름",
+   "type": "c1",
+   "comment": "리버사이드 이주 연도는 A11 1903(안창호 부부 'moved to'), A03·A17 1904(안창호 'moved to'/'left for'), A04 1905(안창호 'settled')로 실제 불일치하고 A18·A19는 1904-07년 거주로 1904를 지지하나, 파차파 캠프 설립(A17 1905 'formed' vs A18·A19 'late 1904 or early 1905')은 정밀도 차이일 뿐 충돌이 아니다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  },
+  "9": {
+   "verdict": "확인",
+   "type": "c1",
+   "comment": "로스앤젤레스 이주 시점을 A04·A11은 1914년, A03은 '1914년부터(since 1914)' 가족이 LA에 머물렀다고, A18은 '1913년 말(late 1913)'로 기술한다.",
+   "cross": "Claude 단독(GPT 미검수)"
+  }
+ }
+}

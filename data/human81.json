@@ -1,0 +1,488 @@
+{
+ "12": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "14": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "21": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "26": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "44": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "59": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "61": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "62": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "58": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "60": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "63": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "80": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "94": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "2 판정 조정"
+ },
+ "112": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "135": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "147": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "156": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "158": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "173": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "189": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "200": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "201": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "204": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "213": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "242": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "249": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "256": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "272": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "351": {
+  "form": "Y",
+  "actual": null,
+  "ident": "?",
+  "cat": "1 단일 검수"
+ },
+ "350": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "352": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "353": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "354": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "355": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "356": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "357": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "358": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "359": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "360": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "361": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "362": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "363": {
+  "form": "Y",
+  "actual": null,
+  "ident": "?",
+  "cat": "1 단일 검수"
+ },
+ "364": {
+  "form": "Y",
+  "actual": null,
+  "ident": "?",
+  "cat": "1 단일 검수"
+ },
+ "365": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "366": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "383": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "377": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "378": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "376": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "381": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "379": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "380": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "382": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "391": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "389": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "404": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "411": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "439": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "2 판정 조정"
+ },
+ "456": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "473": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "475": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "463": {
+  "form": "N",
+  "actual": "PeterDiamond",
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "467": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "472": {
+  "form": "N",
+  "actual": "MelvaMoline",
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "441": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "431": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "482": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "481": {
+  "form": "N",
+  "actual": "Dorothy Bok Yuen Park-Kataoka",
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "494": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "511": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "485": {
+  "form": "Y",
+  "actual": null,
+  "ident": "?",
+  "cat": "2 판정 조정"
+ },
+ "513": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "517": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "522": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "524": {
+  "form": "Y",
+  "actual": null,
+  "ident": "Y",
+  "cat": "1 단일 검수"
+ },
+ "525": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "535": {
+  "form": "Y",
+  "actual": null,
+  "ident": null,
+  "cat": "3 무작위 표본(두 검수 일치)"
+ },
+ "54": {
+  "form": "X",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "55": {
+  "form": "X",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "56": {
+  "form": "X",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ },
+ "57": {
+  "form": "X",
+  "actual": null,
+  "ident": null,
+  "cat": "1 단일 검수"
+ }
+}

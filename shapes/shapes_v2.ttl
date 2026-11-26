@@ -1,0 +1,38 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> . @prefix kdc: <https://hwany1458.github.io/korean-diaspora-kg/kdc/> .
+@prefix prov: <http://www.w3.org/ns/prov#> . @prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> . @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+# Core assertion contract (원고 Table 5) + 이번 연구에서 추가한 출처 표지
+kdc:AssertionShape a sh:NodeShape ; sh:targetClass kdc:Assertion ;
+  sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path kdc:assertionOrigin ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( kdc:catalogImport kdc:publishedDescription kdc:modelProposal kdc:recollection kdc:interpretation ) ] ;
+  sh:property [ sh:path kdc:status ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( kdc:unreviewed kdc:supported kdc:rejected kdc:disputed kdc:withdrawn kdc:superseded ) ] ;
+  sh:property [ sh:path kdc:evidence ; sh:minCount 1 ; sh:class oa:SpecificResource ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class kdc:Record ] ;
+  sh:property [ sh:path kdc:currentReview ; sh:maxCount 1 ] .
+kdc:ReviewedStatusShape a sh:NodeShape ; sh:targetClass kdc:Assertion ;
+  sh:or ( [ sh:path kdc:status ; sh:in ( kdc:unreviewed kdc:withdrawn kdc:superseded ) ]
+          [ sh:path kdc:currentReview ; sh:minCount 1 ] ) .
+kdc:EvidenceShape a sh:NodeShape ; sh:targetClass oa:SpecificResource ;
+  sh:property [ sh:path oa:hasSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:xone ( [ sh:path oa:hasSelector ; sh:minCount 1 ] [ sh:path kdc:wholeResource ; sh:hasValue true ] ) .
+kdc:ReviewShape a sh:NodeShape ; sh:targetClass prov:Activity ;
+  sh:property [ sh:path prov:used ; sh:minCount 1 ; sh:class kdc:Assertion ] ;
+  sh:property [ sh:path prov:wasAssociatedWith ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path prov:endedAtTime ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ;
+  sh:property [ sh:path kdc:outcome ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( kdc:support kdc:reject kdc:uncertain kdc:mixed ) ] ;
+  sh:property [ sh:path kdc:rationale ; sh:minCount 1 ] .
+kdc:SupportedNeedsSupportShape a sh:NodeShape ; sh:targetClass kdc:Assertion ;
+  sh:sparql [ sh:message "supported assertion whose current review is not 'support'" ;
+    sh:select """PREFIX kdc: <https://hwany1458.github.io/korean-diaspora-kg/kdc/>
+      SELECT $this WHERE { $this kdc:status kdc:supported ; kdc:currentReview ?r . ?r kdc:outcome ?o . FILTER(?o != kdc:support) }""" ] .
+kdc:CurrentReviewInHistoryShape a sh:NodeShape ; sh:targetClass kdc:Assertion ;
+  sh:sparql [ sh:message "current review is not in the assertion's review history or does not use it" ;
+    sh:select """PREFIX kdc: <https://hwany1458.github.io/korean-diaspora-kg/kdc/> PREFIX prov: <http://www.w3.org/ns/prov#>
+      SELECT $this WHERE { $this kdc:currentReview ?r . FILTER NOT EXISTS { $this kdc:review ?r . ?r prov:used $this } }""" ] .
+kdc:DisagreementShape a sh:NodeShape ; sh:targetClass kdc:Disagreement ;
+  sh:property [ sh:path prov:hadMember ; sh:minCount 2 ; sh:class kdc:Assertion ] ;
+  sh:property [ sh:path kdc:verdict ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "확인" "다름" "충돌아님" ) ] .

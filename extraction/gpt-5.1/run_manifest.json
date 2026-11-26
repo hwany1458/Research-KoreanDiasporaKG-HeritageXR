@@ -1,0 +1,14 @@
+{
+ "provider": "openai",
+ "model": "gpt-5.1",
+ "started_at": "2026-11-26T12:00:37+00:00",
+ "input": "stored page texts from the first run (snapshots/*.txt)",
+ "system_prompt_sha256": "e29b4c732ceb3cbefff5034cda9d8ccb250ddd543a0a4f3d9b01c32d494f6275",
+ "tool_schema_sha256": "0d2f0b0188d43f57795125fe7d085185de7e8faabbdeb5a2d98fac3cf78fb93d",
+ "sampling": "provider default",
+ "max_chars_per_chunk": 12000,
+ "python": "3.14.5",
+ "openai_sdk": "3.60.0",
+ "finished_at": "2026-11-26T12:26:52+00:00",
+ "items_done": 45
+}

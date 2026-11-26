@@ -1,0 +1,138 @@
+@prefix kdc: <https://hwany1458.github.io/korean-diaspora-kg/kdc/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/> a owl:Ontology ; rdfs:label "kdc: Korean diaspora records assertion vocabulary"@en ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  rdfs:comment "Local terms used by the assertion graph of Lee and Lee, Beyond Fidelity (ACM JOCCH, submitted). Shapes are in shapes/shapes_v3.ttl."@en .
+
+kdc:Assertion a rdfs:Class ; rdfs:label "Assertion" ; rdfs:comment "A statement taken from a source, kept as an rdf:Statement with its origin, evidence, status, and review history."@en .
+kdc:Record a rdfs:Class ; rdfs:label "Record" ; rdfs:comment "A source item of the corpus (catalog record, finding aid, digital-object page, encyclopedia entry, article)."@en .
+kdc:Snapshot a rdfs:Class ; rdfs:label "Snapshot" ; rdfs:comment "A stored copy of a retrieved page, identified by its SHA-256 digest and retrieval time."@en .
+kdc:Disagreement a rdfs:Class ; rdfs:label "Disagreement" ; rdfs:comment "A group of assertions in which sources appeared to state different values for the same attribute, with the verdict reached on re-verification."@en .
+kdc:NameForm a rdfs:Class ; rdfs:label "NameForm" ; rdfs:comment "A written form of a name as returned by an extraction run."@en .
+kdc:PersonHypothesis a rdfs:Class ; rdfs:label "PersonHypothesis" ; rdfs:comment "A person proposed by an extraction run from an explicit identity statement; not a resolved identity."@en .
+kdc:ExtractionRun a rdfs:Class ; rdfs:label "ExtractionRun" ; rdfs:comment "An activity in which a model extracted values from stored page texts."@en .
+kdc:Place a rdfs:Class ; rdfs:label "Place" ; rdfs:comment "A place named in an assertion."@en .
+kdc:Work a rdfs:Class ; rdfs:label "Work" ; rdfs:comment "A work named in an assertion."@en .
+kdc:Event a rdfs:Class ; rdfs:label "Event" ; rdfs:comment "An event named in an assertion."@en .
+kdc:status a rdf:Property ; rdfs:label "status" ; rdfs:comment "Current status of an assertion (one of the status values below)."@en .
+kdc:assertionOrigin a rdf:Property ; rdfs:label "assertionOrigin" ; rdfs:comment "How the asserted value entered the graph (one of the origin values below)."@en .
+kdc:evidence a rdf:Property ; rdfs:label "evidence" ; rdfs:comment "Web Annotation specific resource on which the assertion rests."@en .
+kdc:review a rdf:Property ; rdfs:label "review" ; rdfs:comment "A review activity that examined the assertion."@en .
+kdc:currentReview a rdf:Property ; rdfs:label "currentReview" ; rdfs:comment "The review that determines the current status."@en .
+kdc:outcome a rdf:Property ; rdfs:label "outcome" ; rdfs:comment "Outcome of a review (one of the outcome values below)."@en .
+kdc:rationale a rdf:Property ; rdfs:label "rationale" ; rdfs:comment "Reason given for a review outcome."@en .
+kdc:sourceRoleLabel a rdf:Property ; rdfs:label "sourceRoleLabel" ; rdfs:comment "The word or field label that the source attaches to a value, kept as written (for example \"설립\", \"Publication date\")."@en .
+kdc:attributeLabel a rdf:Property ; rdfs:label "attributeLabel" ; rdfs:comment "The attribute that an RQ2 statement concerns, as recorded during verification."@en .
+kdc:valueAsWritten a rdf:Property ; rdfs:label "valueAsWritten" ; rdfs:comment "The value exactly as the source writes it, where the object of the assertion is a node."@en .
+kdc:aboutAsWritten a rdf:Property ; rdfs:label "aboutAsWritten" ; rdfs:comment "What a date or place is about, as written in the source or returned by a model."@en .
+kdc:subjectAsWritten a rdf:Property ; rdfs:label "subjectAsWritten" ; rdfs:comment "The subject of a relation as written."@en .
+kdc:writtenForm a rdf:Property ; rdfs:label "writtenForm" ; rdfs:comment "The string of a name form."@en .
+kdc:script a rdf:Property ; rdfs:label "script" ; rdfs:comment "Script of a name attestation (Hangul, Hanja, Latin, mixed)."@en .
+kdc:fieldAsRecorded a rdf:Property ; rdfs:label "fieldAsRecorded" ; rdfs:comment "The field of the record in which a name attestation occurs."@en .
+kdc:variantType a rdf:Property ; rdfs:label "variantType" ; rdfs:comment "How a name form differs from the reference form of its person (one of the variant codes below)."@en .
+kdc:verificationAgreement a rdf:Property ; rdfs:label "verificationAgreement" ; rdfs:comment "Whether the two verification passes agreed on a name attestation."@en .
+kdc:singleAttestation a rdf:Property ; rdfs:label "singleAttestation" ; rdfs:comment "True where the person is attested only once in the corpus, so that identity was not reviewed."@en .
+kdc:needsHumanReview a rdf:Property ; rdfs:label "needsHumanReview" ; rdfs:comment "True where an assertion was flagged for human review."@en .
+kdc:wholeResource a rdf:Property ; rdfs:label "wholeResource" ; rdfs:comment "True where the evidence is the whole source rather than a quoted passage."@en .
+kdc:interpretation a rdf:Property ; rdfs:label "interpretation" ; rdfs:comment "Interpretive note attached to evidence or review."@en .
+kdc:verdict a rdf:Property ; rdfs:label "verdict" ; rdfs:comment "Verdict on a disagreement after re-verification (확인 confirmed, 다름 misdescribed, 충돌아님 not a conflict)."@en .
+kdc:disagreementType a rdf:Property ; rdfs:label "disagreementType" ; rdfs:comment "Category of a disagreement (one of the RQ2 categories below)."@en .
+kdc:crossCheck a rdf:Property ; rdfs:label "crossCheck" ; rdfs:comment "How the disagreement was checked a second time."@en .
+kdc:tier a rdf:Property ; rdfs:label "tier" ; rdfs:comment "Corpus tier of a record (1, 2, or 3)."@en .
+kdc:cluster a rdf:Property ; rdfs:label "cluster" ; rdfs:comment "Record cluster (A Ahn family, B Willows aviation school, C Korean American oral histories and papers)."@en .
+kdc:mediaType a rdf:Property ; rdfs:label "mediaType" ; rdfs:comment "Kind of record as described by its holder."@en .
+kdc:sourceURL a rdf:Property ; rdfs:label "sourceURL" ; rdfs:comment "URL of the record as accessed."@en .
+kdc:accessed a rdf:Property ; rdfs:label "accessed" ; rdfs:comment "Date on which the record was accessed."@en .
+kdc:snapshotOf a rdf:Property ; rdfs:label "snapshotOf" ; rdfs:comment "Record of which a snapshot is a copy."@en .
+kdc:sha256 a rdf:Property ; rdfs:label "sha256" ; rdfs:comment "SHA-256 digest of a snapshot."@en .
+kdc:retrievedAt a rdf:Property ; rdfs:label "retrievedAt" ; rdfs:comment "Time at which a snapshot was retrieved."@en .
+kdc:modelIdentifier a rdf:Property ; rdfs:label "modelIdentifier" ; rdfs:comment "Identifier of the model used in an extraction run."@en .
+kdc:instructionsDigest a rdf:Property ; rdfs:label "instructionsDigest" ; rdfs:comment "SHA-256 digest of the extraction instructions."@en .
+kdc:schemaDigest a rdf:Property ; rdfs:label "schemaDigest" ; rdfs:comment "SHA-256 digest of the output schema."@en .
+kdc:samplingSettings a rdf:Property ; rdfs:label "samplingSettings" ; rdfs:comment "Sampling settings of an extraction run."@en .
+kdc:quoteFoundExact a rdf:Property ; rdfs:label "quoteFoundExact" ; rdfs:comment "True where the quotation occurs in the retrieved text with only white space collapsed."@en .
+kdc:quoteFoundAfterNFC a rdf:Property ; rdfs:label "quoteFoundAfterNFC" ; rdfs:comment "True where the quotation occurs in the retrieved text after Unicode NFC normalization."@en .
+kdc:valueInText a rdf:Property ; rdfs:label "valueInText" ; rdfs:comment "True where the returned value occurs in the retrieved text."@en .
+kdc:mentions a rdf:Property ; rdfs:label "mentions" ; rdfs:comment "The record mentions the person or value. Used as rdf:predicate of an assertion."@en .
+kdc:hasNarrator a rdf:Property ; rdfs:label "hasNarrator" ; rdfs:comment "The record has the person as interviewee or narrator. Used as rdf:predicate of an assertion."@en .
+kdc:isAbout a rdf:Property ; rdfs:label "isAbout" ; rdfs:comment "The record is about the person or subject. Used as rdf:predicate of an assertion."@en .
+kdc:depicts a rdf:Property ; rdfs:label "depicts" ; rdfs:comment "The record shows the person. Used as rdf:predicate of an assertion."@en .
+kdc:datedEvent a rdf:Property ; rdfs:label "datedEvent" ; rdfs:comment "A date the source attaches to the subject, qualified by kdc:sourceRoleLabel; the kind of event is not asserted. Used as rdf:predicate of an assertion."@en .
+kdc:residedAt a rdf:Property ; rdfs:label "residedAt" ; rdfs:comment "The person resided at the place; used only where the source uses a residence verb. Used as rdf:predicate of an assertion."@en .
+kdc:associatedWithPlace a rdf:Property ; rdfs:label "associatedWithPlace" ; rdfs:comment "A link to a place that is not stated as residence. Used as rdf:predicate of an assertion."@en .
+kdc:kinOf a rdf:Property ; rdfs:label "kinOf" ; rdfs:comment "A kinship relation stated by the source. Used as rdf:predicate of an assertion."@en .
+kdc:describedAs a rdf:Property ; rdfs:label "describedAs" ; rdfs:comment "A description or attribute that the source gives, labelled by kdc:sourceRoleLabel. Used as rdf:predicate of an assertion."@en .
+kdc:refersTo a rdf:Property ; rdfs:label "refersTo" ; rdfs:comment "Identity assertion: the name form refers to the person. Used as rdf:predicate of an assertion."@en .
+kdc:unreviewed a owl:NamedIndividual ; rdfs:label "unreviewed" ; rdfs:comment "Status: no completed current review."@en .
+kdc:supported a owl:NamedIndividual ; rdfs:label "supported" ; rdfs:comment "Status: current review with outcome support."@en .
+kdc:disputed a owl:NamedIndividual ; rdfs:label "disputed" ; rdfs:comment "Status: current review that did not settle the question (see the article, Section 7.2)."@en .
+kdc:rejected a owl:NamedIndividual ; rdfs:label "rejected" ; rdfs:comment "Status: current review with outcome reject."@en .
+kdc:superseded a owl:NamedIndividual ; rdfs:label "superseded" ; rdfs:comment "Status: replaced by a later assertion linked with prov:wasRevisionOf."@en .
+kdc:withdrawn a owl:NamedIndividual ; rdfs:label "withdrawn" ; rdfs:comment "Status: removed from active use by an attributed decision."@en .
+kdc:support a owl:NamedIndividual ; rdfs:label "support" ; rdfs:comment "Review outcome."@en .
+kdc:reject a owl:NamedIndividual ; rdfs:label "reject" ; rdfs:comment "Review outcome."@en .
+kdc:uncertain a owl:NamedIndividual ; rdfs:label "uncertain" ; rdfs:comment "Review outcome."@en .
+kdc:mixed a owl:NamedIndividual ; rdfs:label "mixed" ; rdfs:comment "Review outcome."@en .
+kdc:publishedDescription a owl:NamedIndividual ; rdfs:label "publishedDescription" ; rdfs:comment "Origin: value transcribed from a published description."@en .
+kdc:catalogImport a owl:NamedIndividual ; rdfs:label "catalogImport" ; rdfs:comment "Origin: value imported from a catalog record."@en .
+kdc:modelProposal a owl:NamedIndividual ; rdfs:label "modelProposal" ; rdfs:comment "Origin: value proposed by a model; unchanged by later review."@en .
+kdc:recollection a owl:NamedIndividual ; rdfs:label "recollection" ; rdfs:comment "Origin: value supplied from recollection."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/CP> a owl:NamedIndividual ; rdfs:label "CP" ; rdfs:comment "Name-variant code: Code-point difference (CJK compatibility ideograph)."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/SC> a owl:NamedIndividual ; rdfs:label "SC" ; rdfs:comment "Name-variant code: Script difference."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/RO> a owl:NamedIndividual ; rdfs:label "RO" ; rdfs:comment "Name-variant code: Romanization variant."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/HV> a owl:NamedIndividual ; rdfs:label "HV" ; rdfs:comment "Name-variant code: Variant Hanja form."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/FM> a owl:NamedIndividual ; rdfs:label "FM" ; rdfs:comment "Name-variant code: Formatting only."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/HO> a owl:NamedIndividual ; rdfs:label "HO" ; rdfs:comment "Name-variant code: Honorific or title."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/IN> a owl:NamedIndividual ; rdfs:label "IN" ; rdfs:comment "Name-variant code: Middle initial abbreviated or omitted."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/PA> a owl:NamedIndividual ; rdfs:label "PA" ; rdfs:comment "Name-variant code: Partial name."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/EN> a owl:NamedIndividual ; rdfs:label "EN" ; rdfs:comment "Name-variant code: English name versus Korean name."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/MA> a owl:NamedIndividual ; rdfs:label "MA" ; rdfs:comment "Name-variant code: Surname changed by marriage."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/FA> a owl:NamedIndividual ; rdfs:label "FA" ; rdfs:comment "Name-variant code: Surname changed by family reconstitution."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/PN> a owl:NamedIndividual ; rdfs:label "PN" ; rdfs:comment "Name-variant code: Pen name, courtesy name, epithet, or earlier name."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/variant/TY> a owl:NamedIndividual ; rdfs:label "TY" ; rdfs:comment "Name-variant code: Error in the source."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/a1> a owl:NamedIndividual ; rdfs:label "a1" ; rdfs:comment "Disagreement category: Temporal role: event roles collapsed into one date slot."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/a2> a owl:NamedIndividual ; rdfs:label "a2" ; rdfs:comment "Disagreement category: Temporal role: difference of precision or completeness."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/a3> a owl:NamedIndividual ; rdfs:label "a3" ; rdfs:comment "Disagreement category: Temporal role: values from different time points."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/b1> a owl:NamedIndividual ; rdfs:label "b1" ; rdfs:comment "Disagreement category: Relation and scope: conflicting relations."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/b2> a owl:NamedIndividual ; rdfs:label "b2" ; rdfs:comment "Disagreement category: Relation and scope: different counting scopes."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/b3> a owl:NamedIndividual ; rdfs:label "b3" ; rdfs:comment "Disagreement category: Relation and scope: different descriptive categories."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/c1> a owl:NamedIndividual ; rdfs:label "c1" ; rdfs:comment "Disagreement category: Value conflict: dates."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/c2> a owl:NamedIndividual ; rdfs:label "c2" ; rdfs:comment "Disagreement category: Value conflict: other attribute values."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/rq2/c3> a owl:NamedIndividual ; rdfs:label "c3" ; rdfs:comment "Disagreement category: Value conflict: descriptive or identifying metadata."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K1> a rdf:Property ; rdfs:label "K1" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 1."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K3> a rdf:Property ; rdfs:label "K3" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 3."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K4> a rdf:Property ; rdfs:label "K4" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 4."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K6> a rdf:Property ; rdfs:label "K6" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 6."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K7> a rdf:Property ; rdfs:label "K7" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 7."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K8> a rdf:Property ; rdfs:label "K8" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 8."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K9> a rdf:Property ; rdfs:label "K9" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 9."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K11> a rdf:Property ; rdfs:label "K11" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 11."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K12> a rdf:Property ; rdfs:label "K12" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 12."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K13> a rdf:Property ; rdfs:label "K13" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 13."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K14> a rdf:Property ; rdfs:label "K14" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 14."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K15> a rdf:Property ; rdfs:label "K15" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 15."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K16> a rdf:Property ; rdfs:label "K16" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 16."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K28> a rdf:Property ; rdfs:label "K28" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 28."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K29> a rdf:Property ; rdfs:label "K29" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 29."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K30> a rdf:Property ; rdfs:label "K30" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 30."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K31> a rdf:Property ; rdfs:label "K31" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 31."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K32> a rdf:Property ; rdfs:label "K32" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 32."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K33> a rdf:Property ; rdfs:label "K33" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 33."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K34> a rdf:Property ; rdfs:label "K34" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 34."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K43> a rdf:Property ; rdfs:label "K43" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 43."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K44> a rdf:Property ; rdfs:label "K44" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 44."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K46> a rdf:Property ; rdfs:label "K46" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 46."@en .
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/r2prop/K48> a rdf:Property ; rdfs:label "K48" ; rdfs:comment "Repeatable, unqualified property of the R2 baseline for disagreement group 48."@en .
+kdc:AssertionShape rdfs:label "AssertionShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:EvidenceShape rdfs:label "EvidenceShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:ReviewShape rdfs:label "ReviewShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:ReviewedStatusShape rdfs:label "ReviewedStatusShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:SupportedNeedsSupportShape rdfs:label "SupportedNeedsSupportShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:CurrentReviewInHistoryShape rdfs:label "CurrentReviewInHistoryShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:DisagreementShape rdfs:label "DisagreementShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:ExtractionRunShape rdfs:label "ExtractionRunShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:SnapshotShape rdfs:label "SnapshotShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .
+kdc:ModelProposalShape rdfs:label "ModelProposalShape" ; rdfs:comment "SHACL shape; defined in shapes/shapes_v3.ttl."@en .

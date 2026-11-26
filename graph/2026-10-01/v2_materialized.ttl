@@ -1,0 +1,272 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kdc: <https://hwany1458.github.io/korean-diaspora-kg/kdc/> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/event/korean-immigration-hawaii> kdc:datedEvent "1902~1905",
+        "1903 to late 1905",
+        "1903–1905" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/org/willows> kdc:datedEvent "1920년 2월 20일",
+        "1920년 7월 5일",
+        "1920년(일자 없음)",
+        "1921년 4월",
+        "1921년 4월 중순경",
+        "a year later (after February 20, 1920)" ;
+    kdc:describedAs "24명",
+        "25 students",
+        "28 students",
+        "30 students",
+        "30명",
+        "77 pilots until 1923",
+        "77명",
+        "nine",
+        "six Korean pilots",
+        "미국인 기술자 1인과 비행사 6명",
+        "오림하·우병옥·이용선·이초",
+        "우병옥·오림하·이용식·이초" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/ahn-family-house> kdc:datedEvent "1960s",
+        "1980s" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A01> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A02> kdc:datedEvent "1996",
+        "2014-04-10 21:47:36" ;
+    kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A03> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P004>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P006>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P007> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A04> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A05> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A06> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A07> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P007> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A08> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P023> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A09> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A10> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P006> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A12> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A13> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P007> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A14> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P004>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P006>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P007> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A15> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A16> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P004>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P007> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/A17> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B03> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P102>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P103>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P104>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P105>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P106>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P107>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P108> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B04> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P102>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P103>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P104>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P105>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P106>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P107>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P110>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P111>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B05> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P102> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P102> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B06> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B07> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P109> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P109> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B08> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P102>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P104>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P105>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P106>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P107>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P108>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P110>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P111>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P117>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P126>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P127> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/B09> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P101> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P102>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C01> kdc:describedAs "Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Hahn, Jeewon; Lee, Woo Joo Janice" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C03> dcterms:creator <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P312> ;
+    kdc:describedAs "Oh, Hyun-Jee; Murabayashi, Duk Hee Lee; Sung, Vivian" ;
+    kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P316> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P316>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P317> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C05> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C06> dcterms:contributor <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P305> ;
+    kdc:datedEvent "1994-07-14" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C07> dcterms:contributor <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P305> ;
+    kdc:datedEvent "1994-06-04" ;
+    kdc:hasNarrator <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P306> ;
+    kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P306> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C09> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P307> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C10> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P309> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P309> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C12> kdc:describedAs "AM-014",
+        "Susan Chun Lee Family Collection" ;
+    kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P301> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C13> kdc:describedAs "AM.014 (AM.014.01~M AM.014.09)",
+        "MS-20140",
+        "Susan Chun Lee Family Papers" ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P301>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P302>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P319>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P320>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P321>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P322>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P323>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P324>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P325>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P326> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C14> kdc:describedAs "AM-055",
+        "Kook Min Hur of Hawaii Records" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C15> kdc:describedAs "Kook Min Hur (Korean National Association) Records",
+        "RG-20550" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C16> kdc:isAbout <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P310> ;
+    kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P310> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C17> dcterms:contributor <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P311> ;
+    kdc:hasNarrator <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P307> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C18> dcterms:creator <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P312> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C19> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/record/C20> kdc:mentions <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P201>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P313> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/work/aviation-field-1920> kdc:datedEvent "1920.2.19",
+        "2/19/1920" ;
+    kdc:describedAs "Korean to have aviation field",
+        "Koreans to Have Aviation Field" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/work/van-bernard-1920> kdc:datedEvent "1920.2.20",
+        "2/26/1920" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P007> kdc:datedEvent "유복자" ;
+    kdc:describedAs "1938",
+        "36세",
+        "3남 2녀",
+        "4자녀 (안필영은 사진에 없음)",
+        "5남매",
+        "5명",
+        "93살" ;
+    kdc:kinOf <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003> .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P005> kdc:datedEvent "1915-",
+        "1915-2015" ;
+    kdc:describedAs "San Diego State College (graduated 1940)",
+        "UC Irvine",
+        "one of the first Korean-American women to attend university",
+        "the first Asian American in the Navy (+ the first female gunnery officer)",
+        "the first Korean American woman in the U.S. Navy",
+        "the first ever Asian-American woman to join the U.S. Navy" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P003> kdc:describedAs "briefly attended … for acting",
+        "dropped out after completion of his second year" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P002> kdc:datedEvent "10월 14일",
+        "1884년 4월",
+        "1884년(고종 21) 4월 21일",
+        "1902년 9월 4일(결혼 다음날)",
+        "1902년 9월4일" ;
+    kdc:describedAs "제10대 충무 단장 (표기 그대로 '충무')",
+        "제6대 총단장" .
+
+<https://hwany1458.github.io/korean-diaspora-kg/kdc/data/person/P001> kdc:datedEvent "1905",
+        "1962 (건국공로훈장)",
+        "1962년 (대한민국장)",
+        "1963",
+        "1963 대한민국장",
+        "late 1904 or early 1905" ;
+    kdc:residedAt <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/los-angeles>,
+        <https://hwany1458.github.io/korean-diaspora-kg/kdc/data/place/riverside> .
+
